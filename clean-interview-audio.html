@@ -1,0 +1,655 @@
+<!doctype html><html lang="en" data-lang="en"><head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9424904813990636" crossorigin="anonymous"></script>
+<meta name="google-adsense-account" content="ca-pub-9424904813990636">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://offex.cyou/clean-interview-audio">
+<meta name="description" content="How to clean up interview audio step by step: balance two voices, cut silence, reduce room noise, and handle echo and lag on remote recordings.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#05060d">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Clean Up Interview Audio (Step-by-Step Guide)">
+<meta property="og:description" content="How to clean up interview audio step by step: balance two voices, cut silence, reduce room noise, and handle echo and lag on remote recordings.">
+<meta property="og:url" content="https://offex.cyou/clean-interview-audio">
+<meta property="og:site_name" content="Offex Audio">
+<meta property="og:image" content="https://offex.cyou/images/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Clean Up Interview Audio (Step-by-Step Guide)">
+<meta name="twitter:description" content="How to clean up interview audio step by step: balance two voices, cut silence, reduce room noise, and handle echo and lag on remote recordings.">
+<meta name="twitter:image" content="https://offex.cyou/images/og-cover.png">
+<title>How to Clean Up Interview Audio (Step-by-Step Guide)</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=5">
+<link rel="stylesheet" href="/premium.css?v=5">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to Clean Up Interview Audio (Step-by-Step Guide)","description":"How to clean up interview audio step by step: balance two voices, cut silence, reduce room noise, and handle echo and lag on remote recordings.","inLanguage":"en","author":{"@type":"Person","name":"Deepu"},"publisher":{"@type":"Organization","name":"Offex Audio"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://offex.cyou/clean-interview-audio"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why is interview audio harder to clean than a solo recording?","acceptedAnswer":{"@type":"Answer","text":"Two voices arrive at different levels, with different room noise, and often on separate tracks. Each problem needs its own pass, and one voice usually needs more work than the other."}},{"@type":"Question","name":"How do I match the loudness of two interview voices?","acceptedAnswer":{"@type":"Answer","text":"Clean and de-noise each voice, then bring both to the same average loudness before compressing. Levelling after noise removal keeps the balance stable."}},{"@type":"Question","name":"Can I fix echo on a remote interview?","acceptedAnswer":{"@type":"Answer","text":"Only partially. Remote calls add compression and echo that software cannot fully undo. Clean what you can, gate the gaps, and re-record anything that is genuinely unusable."}}]}</script>
+  
+  
+<style id="offex-gate-css">
+/* Offex site gate — shared styles for the "site temporarily down" notice.
+   Warm glass card over a dimmed, blurred backdrop. Mobile-first: built to
+   read cleanly from 360px up, and never wider than the viewport. */
+
+.offex-gate,
+.offex-gate *,
+.offex-gate *::before,
+.offex-gate *::after {
+  box-sizing: border-box;
+}
+
+.offex-gate {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 2147483000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  overflow: hidden;
+  background:
+    radial-gradient(120% 90% at 50% 0%, rgba(64, 38, 16, 0.9), rgba(20, 12, 6, 0.95) 72%),
+    rgba(18, 11, 6, 0.94);
+  -webkit-backdrop-filter: blur(12px) saturate(115%);
+  backdrop-filter: blur(12px) saturate(115%);
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  animation: offex-gate-fade 0.28s ease-out both;
+}
+
+.offex-gate-lock {
+  overflow: hidden;
+}
+
+.offex-gate__card {
+  position: relative;
+  width: 100%;
+  max-width: 430px;
+  max-height: calc(100vh - 32px);
+  max-height: calc(100dvh - 32px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  padding: 22px 18px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  border-radius: 22px;
+  background:
+    radial-gradient(140% 70% at 50% -10%, rgba(255, 214, 156, 0.75), rgba(255, 214, 156, 0) 62%),
+    linear-gradient(168deg, rgba(255, 253, 248, 0.97), rgba(255, 245, 232, 0.95) 55%, rgba(255, 238, 216, 0.96));
+  box-shadow:
+    0 24px 60px -18px rgba(46, 26, 10, 0.6),
+    0 1px 0 rgba(255, 255, 255, 0.8) inset,
+    0 0 0 1px rgba(205, 146, 82, 0.18) inset;
+  color: #33210f;
+  text-align: center;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  animation: offex-gate-rise 0.34s cubic-bezier(0.22, 0.9, 0.3, 1) both;
+}
+
+.offex-gate__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0 0 12px;
+  padding: 5px 11px;
+  border: 1px solid rgba(206, 142, 66, 0.35);
+  border-radius: 999px;
+  background: rgba(255, 236, 209, 0.75);
+  color: #9a5a12;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.offex-gate__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #d98218;
+  box-shadow: 0 0 0 0 rgba(217, 130, 24, 0.55);
+  animation: offex-gate-pulse 2.1s ease-out infinite;
+}
+
+.offex-gate__title {
+  margin: 0 0 10px;
+  color: #2c1a08;
+  font-size: 1.4rem;
+  font-weight: 800;
+  line-height: 1.18;
+  letter-spacing: -0.015em;
+}
+
+.offex-gate__text {
+  margin: 0 auto 18px;
+  max-width: 34ch;
+  color: #5b452c;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.offex-gate__cta {
+  display: block;
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 15px;
+  background: linear-gradient(180deg, #f2a44b 0%, #e08a22 48%, #c96f10 100%);
+  box-shadow:
+    0 10px 22px -10px rgba(150, 80, 8, 0.75),
+    0 1px 0 rgba(255, 255, 255, 0.55) inset,
+    0 -2px 0 rgba(120, 60, 4, 0.25) inset;
+  color: #ffffff;
+  text-decoration: none;
+  text-shadow: 0 1px 1px rgba(105, 52, 2, 0.35);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, filter 0.16s ease;
+}
+
+.offex-gate__cta-label {
+  display: block;
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+
+.offex-gate__cta-meta {
+  display: block;
+  margin-top: 3px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: rgba(255, 247, 236, 0.92);
+  text-shadow: none;
+}
+
+.offex-gate__cta:hover {
+  filter: brightness(1.03);
+}
+
+.offex-gate__cta:active {
+  transform: translateY(1px);
+  box-shadow:
+    0 6px 14px -10px rgba(150, 80, 8, 0.8),
+    0 1px 0 rgba(255, 255, 255, 0.4) inset;
+}
+
+.offex-gate__note {
+  margin: 10px 0 0;
+  color: #7d6549;
+  font-size: 0.76rem;
+  line-height: 1.45;
+}
+
+.offex-gate__contact {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(196, 146, 92, 0.28);
+  font-size: 0.83rem;
+  line-height: 1.5;
+  color: #6b5338;
+}
+
+.offex-gate__contact-text {
+  display: block;
+}
+
+.offex-gate__ig {
+  display: inline-block;
+  margin-top: 4px;
+  color: #b1600c;
+  font-weight: 800;
+  font-size: 0.95rem;
+  text-decoration: none;
+  border-bottom: 1.5px solid rgba(177, 96, 12, 0.35);
+}
+
+.offex-gate__ig:hover,
+.offex-gate__ig:focus {
+  color: #8f4a06;
+  border-bottom-color: rgba(143, 74, 6, 0.7);
+}
+
+.offex-gate__cta:focus-visible {
+  outline: none;
+  box-shadow:
+    0 0 0 3px rgba(143, 74, 6, 0.55),
+    0 10px 22px -10px rgba(150, 80, 8, 0.75),
+    0 1px 0 rgba(255, 255, 255, 0.55) inset;
+}
+
+.offex-gate__ig:focus-visible {
+  outline: 3px solid #8f4a06;
+  outline-offset: 2px;
+}
+
+@media (min-width: 520px) {
+  .offex-gate {
+    padding: 24px;
+  }
+
+  .offex-gate__card {
+    padding: 28px 26px 24px;
+    border-radius: 24px;
+  }
+
+  .offex-gate__title {
+    font-size: 1.62rem;
+  }
+
+  .offex-gate__text {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 359px) {
+  .offex-gate {
+    padding: 10px;
+  }
+
+  .offex-gate__card {
+    padding: 18px 14px 16px;
+  }
+
+  .offex-gate__title {
+    font-size: 1.24rem;
+  }
+}
+
+@keyframes offex-gate-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes offex-gate-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes offex-gate-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(217, 130, 24, 0.5);
+  }
+  70% {
+    box-shadow: 0 0 0 7px rgba(217, 130, 24, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(217, 130, 24, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .offex-gate,
+  .offex-gate__card,
+  .offex-gate__dot {
+    animation: none;
+  }
+
+  .offex-gate__cta {
+    transition: none;
+  }
+}
+
+</style>
+<script id="offex-gate-js">
+/* Offex site gate — "site temporarily down" notice with the app download.
+ *
+ * App-only mode: while the gate is on, the site cannot be used in a browser
+ * at all. The overlay covers the whole viewport, the page behind it cannot be
+ * clicked, scrolled or focused, and there is no way to close it from the UI
+ * (no close button, no backdrop click, no Escape). The only actions are
+ * "Download the app" and the Instagram contact link.
+ *
+ * ONE SWITCH: set OFFEX_GATE to false (and redeploy) to bring the normal
+ * site back on every page instantly. Nothing else needs to change.
+ *
+ * The gate is purely visual/pointer-based: it is appended to <body> as a
+ * sibling of the page, so all page HTML and text stay in the document and
+ * stay readable by crawlers. Nothing is removed, hidden with display:none,
+ * redirected or marked noindex.
+ */
+(function () {
+  "use strict";
+
+  /* ---- configuration -------------------------------------------------- */
+  var OFFEX_GATE = true;                        /* master switch        */
+  var APK_URL = "/OffexStudio.apk";
+  var APK_NAME = "OffexStudio.apk";
+  var IG_URL = "https://instagram.com/offexyt";
+  var IG_HANDLE = "@offexyt";
+
+  if (!OFFEX_GATE) return;
+  if (window.__offexGateMounted) return;
+  window.__offexGateMounted = true;
+
+  function el(tag, className, text) {
+    var node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text) node.textContent = text;
+    return node;
+  }
+
+  function buildGate() {
+    var root = el("div", "offex-gate");
+    root.id = "offex-gate";
+    root.setAttribute("role", "dialog");
+    root.setAttribute("aria-modal", "true");
+    root.setAttribute("aria-labelledby", "offex-gate-title");
+    root.setAttribute("aria-describedby", "offex-gate-desc");
+    /* Inline safety net: the gate stays full-screen and on top even if the
+       shared stylesheet fails to load. Everything else comes from gate.css. */
+    root.style.cssText =
+      "position:fixed;top:0;right:0;bottom:0;left:0;width:100%;height:100%;" +
+      "z-index:2147483000;display:flex;align-items:center;justify-content:center;padding:16px;";
+
+    var card = el("div", "offex-gate__card");
+
+    var eyebrow = el("p", "offex-gate__eyebrow");
+    eyebrow.appendChild(el("span", "offex-gate__dot"));
+    eyebrow.appendChild(document.createTextNode("Maintenance notice"));
+
+    var title = el("h2", "offex-gate__title", "Site temporarily down");
+    title.id = "offex-gate-title";
+
+    var desc = el(
+      "p",
+      "offex-gate__text",
+      "Please download the app and enjoy \u2014 the same tools, no browser needed. The website stays offline until further notice."
+    );
+    desc.id = "offex-gate-desc";
+
+    var cta = el("a", "offex-gate__cta");
+    cta.href = APK_URL;
+    cta.setAttribute("download", APK_NAME);
+    cta.setAttribute("rel", "noopener");
+    cta.appendChild(el("span", "offex-gate__cta-label", "Download the app"));
+    cta.appendChild(
+      el("span", "offex-gate__cta-meta", "Android \u00b7 version 8.0 \u00b7 15.9 MB")
+    );
+
+    var note = el(
+      "p",
+      "offex-gate__note",
+      "Tap the button to install. Your browser may ask you to allow installs from this site."
+    );
+
+    var contact = el("div", "offex-gate__contact");
+    contact.appendChild(el("span", "offex-gate__contact-text", "Need help? Message us on Instagram"));
+    var ig = el("a", "offex-gate__ig", IG_HANDLE);
+    ig.href = IG_URL;
+    ig.target = "_blank";
+    ig.rel = "noopener noreferrer";
+    contact.appendChild(ig);
+
+    card.appendChild(eyebrow);
+    card.appendChild(title);
+    card.appendChild(desc);
+    card.appendChild(cta);
+    card.appendChild(note);
+    card.appendChild(contact);
+    root.appendChild(card);
+
+    /* Backdrop clicks are swallowed: nothing behind the gate is reachable. */
+    root.addEventListener(
+      "click",
+      function (event) {
+        if (event.target === root) {
+          event.preventDefault();
+          event.stopPropagation();
+        }
+      },
+      true
+    );
+
+    /* Touch scrolling outside the card is swallowed too, so the page behind
+       cannot be scrolled with a finger on mobile. */
+    root.addEventListener(
+      "touchmove",
+      function (event) {
+        var inCard = card.contains(event.target);
+        var scrollable = card.scrollHeight > card.clientHeight + 1;
+        if (!inCard || !scrollable) {
+          event.preventDefault();
+        }
+      },
+      { passive: false }
+    );
+
+    return { root: root, card: card, cta: cta, ig: ig };
+  }
+
+  function trapFocus(event, parts) {
+    if (event.key !== "Tab") return;
+    var first = parts.cta;
+    var last = parts.ig;
+    var active = document.activeElement;
+    if (event.shiftKey) {
+      if (active === first || !parts.root.contains(active)) {
+        event.preventDefault();
+        last.focus();
+      }
+    } else if (active === last || !parts.root.contains(active)) {
+      event.preventDefault();
+      first.focus();
+    }
+  }
+
+  function lockScroll() {
+    document.documentElement.classList.add("offex-gate-lock");
+    if (document.body) document.body.classList.add("offex-gate-lock");
+    /* Inline fallback for pages whose stylesheet loads late. */
+    document.documentElement.style.overflow = "hidden";
+    if (document.body) document.body.style.overflow = "hidden";
+  }
+
+  var parts = null;
+  var observer = null;
+
+  function mount() {
+    parts = buildGate();
+    document.body.appendChild(parts.root);
+    lockScroll();
+
+    /* Escape never closes the gate; it is captured before the page sees it. */
+    document.addEventListener(
+      "keydown",
+      function (event) {
+        if (event.key === "Escape" || event.key === "Esc" || event.keyCode === 27) {
+          event.preventDefault();
+          event.stopPropagation();
+          return;
+        }
+        trapFocus(event, parts);
+      },
+      true
+    );
+
+    /* Keep keyboard focus inside the gate. */
+    document.addEventListener(
+      "focusin",
+      function (event) {
+        if (parts.root.contains(event.target)) return;
+        try {
+          parts.cta.focus({ preventScroll: true });
+        } catch (err) {
+          /* focus is a nicety, not a requirement */
+        }
+      },
+      true
+    );
+
+    try {
+      parts.cta.focus({ preventScroll: true });
+    } catch (err) {
+      /* ignore */
+    }
+
+    /* If another script strips the overlay out or unlocks the page, restore it. */
+    if (window.MutationObserver) {
+      observer = new MutationObserver(function () {
+        if (!document.getElementById("offex-gate")) {
+          document.body.appendChild(parts.root);
+        }
+        lockScroll();
+      });
+      observer.observe(document.body, { childList: true });
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", mount);
+  } else {
+    mount();
+  }
+})();
+
+</script>
+</head>
+<body class="oa-body">
+<header class="oa-header">
+  <div class="oa-header-in">
+    <a class="oa-brand" href="/"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="10" x2="3" y2="14"/><line x1="7.5" y1="6" x2="7.5" y2="18"/><line x1="12" y1="2" x2="12" y2="22"/><line x1="16.5" y1="7" x2="16.5" y2="17"/><line x1="21" y1="4" x2="21" y2="20"/></svg></span>Offex Audio</a>
+    <nav class="oa-nav" aria-label="Primary">
+      <a href="/#removeTool">Remove Silence</a>
+      <a href="/#enhanceTool">Enhancer</a>
+      <a href="/#isolateTool">Voice / BGM</a>
+      <a href="/blog">Guides</a>
+      <a href="/about">About</a>
+      <div class="lang-switcher">
+        <label for="langSelect">Language</label>
+        <select id="langSelect" class="lang-select" aria-label="Language">
+          <option value="/" data-lang="en">English</option>
+          <option value="/hi/" data-lang="hi">हिन्दी</option>
+          <option value="/es/" data-lang="es">Español</option>
+          <option value="/pt/" data-lang="pt">Português</option>
+          <option value="/ar/" data-lang="ar">العربية</option>
+          <option value="/ru/" data-lang="ru">Русский</option>
+          <option value="/id/" data-lang="id">Bahasa Indonesia</option>
+          <option value="/fr/" data-lang="fr">Français</option>
+          <option value="/de/" data-lang="de">Deutsch</option>
+        </select>
+      </div>
+            <a class="cta" href="/">Open tools</a>
+    </nav>
+  </div>
+</header>
+<main class="oa-shell">
+<div class="oa-hero">
+  <span class="oa-kicker">Audio guide</span>
+  <h1>How to Clean Up Interview Audio: A Practical Step-by-Step Guide</h1>
+  <p class="lede">Offex Audio &middot; Practical audio-editing guide</p>
+</div>
+<article class="oa-card oa-prose">
+<p>Interview audio is harder to clean than a solo recording because it arrives messy in predictable ways: two voices at different levels, room noise on both tracks, one guest louder than the other, and a hum from a light or a fan that neither of you noticed while talking. The good news is that interview cleanup follows a repeatable sequence. Work in the right order, make each step small, and a raw two-track recording can become something that sounds like it was captured in a treated room. This guide walks through the full process, from preparation to final export, with the specific thresholds and settings that keep the voices natural.</p>
+<h2>Why Interview Audio Is Different</h2>
+<p>In a solo podcast you control one microphone and one room. In an interview you inherit whatever the guest's side sounded like — often a phone call, a video chat, or a second microphone placed on a different desk with a different noise floor. The two tracks may differ in tone, in level, and in noise. The job is to make them sound like they belong in the same conversation, then to remove the distractions that pull a listener out of it.</p>
+<p>That means working on each voice separately before you combine them, and treating the cleanup as a chain rather than a single magic fix.</p>
+<h3>Before You Edit: Gather What You Have</h3>
+<p>Collect everything: the host track, the guest track, any backup recording, and — most importantly — a stretch of room tone from each location. Room tone is ten to thirty seconds of silence recorded in the same room with the same microphones, and it is the reference many cleanup tools use to learn the noise they should subtract. If you have it, you are ahead. If not, you can often find a quiet gap between sentences to sample instead.</p>
+<p>If the interview was recorded on separate devices, note whether they used the same sample rate. Mismatched rates cause drift and pitch problems when you combine them, so convert to a common rate — 48 kHz — before you align anything.</p>
+<h2>Step 1: Sync and Separate</h2>
+<p>If you have two separate files, align them so the voices line up in time. A clap at the start of the session, or any sharp shared sound, gives you a visual and audible marker to line up on. Zoom in to the waveform and match the peaks. Drift of even a few milliseconds is audible as a slapback echo when the tracks play together, so check the alignment again near the end of the recording, not just the start.</p>
+<p>Once aligned, keep the voices on separate tracks for now. You will process each one independently.</p>
+<h2>Step 2: Trim and Remove Silence</h2>
+<p>Cut the dead air first. Long gaps, the shuffle before the interview begins, and the "ums" that stretch into silence all make a recording feel slow. Removing silence tightens the pacing and shortens the file, and it also gives later tools less empty noise to amplify.</p>
+<p>Do not cut every breath — removing all breaths makes speech sound unnatural and rushed. Trim the long pauses, the false starts, and the administrative chatter. Leave the natural short gaps that keep conversation flowing. A simple approach is to remove silence longer than about 0.7 to 1.0 seconds, using a tool that can do it automatically, then review the cuts by ear.</p>
+<h3>Handling the Two Tracks Differently</h3>
+<p>The guest's track often has more noise than yours. Trim each independently; do not assume the same silence threshold works for both.</p>
+<h2>Step 3: Reduce Noise on Each Track</h2>
+<p>Now tackle the hum and hiss. Apply noise reduction to the host track and the guest track separately, using each one's own room tone as the sample.</p>
+<p>Keep the reduction modest. Aggressive noise reduction leaves behind a watery, metallic artefact, sometimes called "musical noise," that is more distracting than the original hum. A reduction of around 6 to 12 dB on the noise floor is usually enough for a steady hum; the ear forgives a faint background over the sound of a robot. Apply it in a couple of light passes rather than one heavy pass, checking after each.</p>
+<p>For a constant low hum from electrical equipment, a high-pass filter set between 80 and 120 Hz removes much of it without touching the voice. For broadband hiss, the noise-reduction tool is the right choice.</p>
+<h3>Separating Voice From Music</h3>
+<p>If the interview sits over a music bed, or if you only have a mixed file where the voice and background music are combined, you can separate the voice from the music to isolate the speech. A stem-splitting tool does this by analysing the frequencies and stereo image that music and voice occupy. It is never perfect — separation always leaves a little artefact — but it can rescue an interview recorded in a noisy café or one where music was playing.</p>
+<h2>Step 4: Match Tone and Level Between Voices</h2>
+<p>With both tracks clean, make them sound like one conversation. Two voices from different rooms and microphones differ in tone and level, and the mismatch is jarring.</p>
+<ol>
+<li>Apply the same high-pass filter (80 to 100 Hz) to both, so both lose low rumble equally.</li>
+<li>Use gentle EQ to match brightness. If one voice is duller, a small boost of 1 to 3 dB somewhere between 2 and 5 kHz can add presence. If one is harsh, a small cut in the same range smooths it. Move in small increments; 1 to 2 dB is often all it takes.</li>
+<li>Level-match the two tracks so both voices average similar loudness. Set your host and guest to the same target, such as −18 dBFS average, before the final loudness stage.</li>
+</ol>
+<p>Do the tonal matching by ear, switching back and forth between the two voices, aiming for "same room" rather than "identical."</p>
+<h3>Gain and Compression</h3>
+<p>After matching, apply gentle compression to each voice so quiet words and loud laughs sit closer together. A ratio of around 2:1 to 3:1, a threshold set so only the louder parts are caught, and a soft knee will do the job. Too much compression flattens the life out of a conversation, so aim for consistency, not for maximum loudness.</p>
+<h2>Step 5: Assemble and Finalise</h2>
+<p>Now combine the two cleaned, matched tracks into your final mix.</p>
+<ol>
+<li>Pan two voices subtly if you are working in stereo — for example, host slightly left and guest slightly right — but keep it gentle; hard panning is disorienting.</li>
+<li>Check the whole conversation for level jumps where the two tracks meet, and smooth any that stand out.</li>
+<li>Match the overall loudness to your delivery target — around −16 LUFS for a stereo podcast or −19 LUFS for mono — with true peaks no higher than −1 dBTP.</li>
+<li>Listen end to end on both headphones and a small speaker, because problems hide in one and show up in the other.</li>
+</ol>
+<p>If you want a faster path for the early steps, a web tool can remove silence and clean background noise from each track before you match and finalise. Offex Audio runs those steps on our secure server, which suits interviews recorded on a laptop when you would rather not install a full editor just to trim silence and tame a hum.</p>
+<h2>A Quick Troubleshooting Guide</h2>
+<ul>
+<li>Voice sounds robotic after cleanup: you over-applied noise reduction. Undo and use less, in lighter passes.</li>
+<li>One voice sounds distant: it was recorded farther from its microphone. Get closer in future sessions; for now, a gentle presence boost and compression help but cannot fully fix distance.</li>
+<li>Echo when both tracks play together: the tracks are misaligned by a few milliseconds. Re-check your sync at the start and end.</li>
+<li>Sibilance too sharp after EQ: add a light de-esser or reduce your high-frequency boost.</li>
+<li>Loudness jumps between speakers: revisit the level matching in step four; the two tracks were not brought to the same average.</li>
+</ul>
+<h2>Conclusion</h2>
+<p>Cleaning interview audio is a sequence, and the sequence is what makes it work. Gather your tracks and room tone, sync and separate, trim the long silences, reduce noise on each voice using its own sample, match the tone and level between speakers, then assemble and set your final loudness. Keep every step gentle and check constantly, because the goal is not a sterile recording — it is two voices that sound like they shared the same room and the same conversation. Follow the order, resist the urge to over-process, and even a rough two-track interview becomes something a listener can enjoy without noticing the technical seams at all.</p>
+<h2>Frequently asked questions</h2>
+<div class="oa-faq"><details><summary>Why is interview audio harder to clean than a solo recording?</summary><p>Two voices arrive at different levels, with different room noise, and often on separate tracks. Each problem needs its own pass, and one voice usually needs more work than the other.</p></details><details><summary>How do I match the loudness of two interview voices?</summary><p>Clean and de-noise each voice, then bring both to the same average loudness before compressing. Levelling after noise removal keeps the balance stable.</p></details><details><summary>Can I fix echo on a remote interview?</summary><p>Only partially. Remote calls add compression and echo that software cannot fully undo. Clean what you can, gate the gaps, and re-record anything that is genuinely unusable.</p></details></div>
+<p style="margin-top:26px"><a class="oa-btn primary" href="/">Try the free audio tools &rarr;</a></p>
+<h2>Related guides and tools</h2>
+<div class="oa-grid"><a class="oa-tile" href="/remove-silence-from-audio-guide"><h3>Remove silence from audio</h3><p>Cut dead air between questions and answers.</p></a><a class="oa-tile" href="/clean-background-noise-voice-recordings"><h3>Clean background noise</h3><p>Reduce the room tone on each speaker.</p></a><a class="oa-tile" href="/remove-echo-reverb"><h3>Remove echo and reverb</h3><p>Handle reflections on remote recordings.</p></a></div>
+</article>
+</main>
+<footer class="oa-footer">
+  <div class="cols">
+    <div>
+      <a class="oa-brand" href="/"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="10" x2="3" y2="14"/><line x1="7.5" y1="6" x2="7.5" y2="18"/><line x1="12" y1="2" x2="12" y2="22"/><line x1="16.5" y1="7" x2="16.5" y2="17"/><line x1="21" y1="4" x2="21" y2="20"/></svg></span>Offex Audio</a>
+      <p style="margin-top:12px;max-width:36ch">Free online audio tools: remove silence, clean noisy voice recordings and separate voice from music. No install, no signup.</p>
+    </div>
+    <div><h4>Tools</h4>
+      <a href="/#removeTool">Remove Silence</a>
+      <a href="/#enhanceTool">Audio Enhancer</a>
+      <a href="/#isolateTool">Voice / BGM Isolation</a>
+      <a href="/">Open the tools</a>
+    </div>
+    <div><h4>Guides</h4>
+      <a href="/remove-silence-from-audio-guide">Remove silence from audio</a>
+      <a href="/clean-background-noise-voice-recordings">Clean background noise</a>
+      <a href="/remove-echo-reverb">Remove echo &amp; reverb</a>
+      <a href="/record-clean-voice">Record clean voice</a>
+      <a href="/blog">All guides</a>
+    </div>
+    <div><h4>Site</h4>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms</a>
+      <a href="/app-ui">App version</a>
+      <a href="https://www.instagram.com/offexyt" target="_blank" rel="noopener noreferrer">@offexyt</a>
+    </div>
+  </div>
+  <div class="base"><span>&copy; 2026 Offex Audio &middot; Free online audio tools</span><span>Made by Deepu</span></div>
+</footer>
+<script>
+(function(){if(!("serviceWorker" in navigator))return;try{
+navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){try{r.unregister();}catch(e){}});}).catch(function(){});
+}catch(e){}})();
+</script>
+<script src="/lang-switch.js" defer></script>
+</body></html>

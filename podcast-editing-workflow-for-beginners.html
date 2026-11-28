@@ -1,0 +1,661 @@
+<!doctype html><html lang="en" data-lang="en"><head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9424904813990636" crossorigin="anonymous"></script>
+<meta name="google-adsense-account" content="ca-pub-9424904813990636">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://offex.cyou/podcast-editing-workflow-for-beginners">
+<meta name="description" content="A beginner-friendly podcast editing workflow: record clean audio, remove silence, reduce noise, level voices and export the right format — step by step.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#05060d">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Podcast Editing Workflow for Beginners (Step by Step)">
+<meta property="og:description" content="A beginner-friendly podcast editing workflow: record clean audio, remove silence, reduce noise, level voices and export the right format — step by step.">
+<meta property="og:url" content="https://offex.cyou/podcast-editing-workflow-for-beginners">
+<meta property="og:site_name" content="Offex Audio">
+<meta property="og:image" content="https://offex.cyou/images/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Podcast Editing Workflow for Beginners (Step by Step)">
+<meta name="twitter:description" content="A beginner-friendly podcast editing workflow: record clean audio, remove silence, reduce noise, level voices and export the right format — step by step.">
+<meta name="twitter:image" content="https://offex.cyou/images/og-cover.png">
+<title>Podcast Editing Workflow for Beginners (Step by Step)</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=5">
+<link rel="stylesheet" href="/premium.css?v=5">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Podcast Editing Workflow for Beginners (Step by Step)","description":"A beginner-friendly podcast editing workflow: record clean audio, remove silence, reduce noise, level voices and export the right format — step by step.","inLanguage":"en","author":{"@type":"Person","name":"Deepu"},"publisher":{"@type":"Organization","name":"Offex Audio"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://offex.cyou/podcast-editing-workflow-for-beginners"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How long should editing one podcast episode take?","acceptedAnswer":{"@type":"Answer","text":"With a repeatable workflow, a one-hour conversation usually edits down in under an hour once you stop re-deciding every step. Trim silence, clean noise, level, then export."}},{"@type":"Question","name":"Do I need paid software to edit a podcast?","acceptedAnswer":{"@type":"Answer","text":"No. You can remove silence, clean background noise and prepare files with free browser tools, then use any editor for final polish if you want more control."}},{"@type":"Question","name":"What order should I edit in?","acceptedAnswer":{"@type":"Answer","text":"Trim dead air first, then reduce steady noise, then balance loudness between speakers, and export last. Doing noise removal after levelling undoes your level work."}}]}</script>
+  
+  
+<style id="offex-gate-css">
+/* Offex site gate — shared styles for the "site temporarily down" notice.
+   Warm glass card over a dimmed, blurred backdrop. Mobile-first: built to
+   read cleanly from 360px up, and never wider than the viewport. */
+
+.offex-gate,
+.offex-gate *,
+.offex-gate *::before,
+.offex-gate *::after {
+  box-sizing: border-box;
+}
+
+.offex-gate {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 2147483000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  overflow: hidden;
+  background:
+    radial-gradient(120% 90% at 50% 0%, rgba(64, 38, 16, 0.9), rgba(20, 12, 6, 0.95) 72%),
+    rgba(18, 11, 6, 0.94);
+  -webkit-backdrop-filter: blur(12px) saturate(115%);
+  backdrop-filter: blur(12px) saturate(115%);
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  animation: offex-gate-fade 0.28s ease-out both;
+}
+
+.offex-gate-lock {
+  overflow: hidden;
+}
+
+.offex-gate__card {
+  position: relative;
+  width: 100%;
+  max-width: 430px;
+  max-height: calc(100vh - 32px);
+  max-height: calc(100dvh - 32px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  padding: 22px 18px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  border-radius: 22px;
+  background:
+    radial-gradient(140% 70% at 50% -10%, rgba(255, 214, 156, 0.75), rgba(255, 214, 156, 0) 62%),
+    linear-gradient(168deg, rgba(255, 253, 248, 0.97), rgba(255, 245, 232, 0.95) 55%, rgba(255, 238, 216, 0.96));
+  box-shadow:
+    0 24px 60px -18px rgba(46, 26, 10, 0.6),
+    0 1px 0 rgba(255, 255, 255, 0.8) inset,
+    0 0 0 1px rgba(205, 146, 82, 0.18) inset;
+  color: #33210f;
+  text-align: center;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  animation: offex-gate-rise 0.34s cubic-bezier(0.22, 0.9, 0.3, 1) both;
+}
+
+.offex-gate__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0 0 12px;
+  padding: 5px 11px;
+  border: 1px solid rgba(206, 142, 66, 0.35);
+  border-radius: 999px;
+  background: rgba(255, 236, 209, 0.75);
+  color: #9a5a12;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.offex-gate__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #d98218;
+  box-shadow: 0 0 0 0 rgba(217, 130, 24, 0.55);
+  animation: offex-gate-pulse 2.1s ease-out infinite;
+}
+
+.offex-gate__title {
+  margin: 0 0 10px;
+  color: #2c1a08;
+  font-size: 1.4rem;
+  font-weight: 800;
+  line-height: 1.18;
+  letter-spacing: -0.015em;
+}
+
+.offex-gate__text {
+  margin: 0 auto 18px;
+  max-width: 34ch;
+  color: #5b452c;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.offex-gate__cta {
+  display: block;
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 15px;
+  background: linear-gradient(180deg, #f2a44b 0%, #e08a22 48%, #c96f10 100%);
+  box-shadow:
+    0 10px 22px -10px rgba(150, 80, 8, 0.75),
+    0 1px 0 rgba(255, 255, 255, 0.55) inset,
+    0 -2px 0 rgba(120, 60, 4, 0.25) inset;
+  color: #ffffff;
+  text-decoration: none;
+  text-shadow: 0 1px 1px rgba(105, 52, 2, 0.35);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, filter 0.16s ease;
+}
+
+.offex-gate__cta-label {
+  display: block;
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+
+.offex-gate__cta-meta {
+  display: block;
+  margin-top: 3px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: rgba(255, 247, 236, 0.92);
+  text-shadow: none;
+}
+
+.offex-gate__cta:hover {
+  filter: brightness(1.03);
+}
+
+.offex-gate__cta:active {
+  transform: translateY(1px);
+  box-shadow:
+    0 6px 14px -10px rgba(150, 80, 8, 0.8),
+    0 1px 0 rgba(255, 255, 255, 0.4) inset;
+}
+
+.offex-gate__note {
+  margin: 10px 0 0;
+  color: #7d6549;
+  font-size: 0.76rem;
+  line-height: 1.45;
+}
+
+.offex-gate__contact {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(196, 146, 92, 0.28);
+  font-size: 0.83rem;
+  line-height: 1.5;
+  color: #6b5338;
+}
+
+.offex-gate__contact-text {
+  display: block;
+}
+
+.offex-gate__ig {
+  display: inline-block;
+  margin-top: 4px;
+  color: #b1600c;
+  font-weight: 800;
+  font-size: 0.95rem;
+  text-decoration: none;
+  border-bottom: 1.5px solid rgba(177, 96, 12, 0.35);
+}
+
+.offex-gate__ig:hover,
+.offex-gate__ig:focus {
+  color: #8f4a06;
+  border-bottom-color: rgba(143, 74, 6, 0.7);
+}
+
+.offex-gate__cta:focus-visible {
+  outline: none;
+  box-shadow:
+    0 0 0 3px rgba(143, 74, 6, 0.55),
+    0 10px 22px -10px rgba(150, 80, 8, 0.75),
+    0 1px 0 rgba(255, 255, 255, 0.55) inset;
+}
+
+.offex-gate__ig:focus-visible {
+  outline: 3px solid #8f4a06;
+  outline-offset: 2px;
+}
+
+@media (min-width: 520px) {
+  .offex-gate {
+    padding: 24px;
+  }
+
+  .offex-gate__card {
+    padding: 28px 26px 24px;
+    border-radius: 24px;
+  }
+
+  .offex-gate__title {
+    font-size: 1.62rem;
+  }
+
+  .offex-gate__text {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 359px) {
+  .offex-gate {
+    padding: 10px;
+  }
+
+  .offex-gate__card {
+    padding: 18px 14px 16px;
+  }
+
+  .offex-gate__title {
+    font-size: 1.24rem;
+  }
+}
+
+@keyframes offex-gate-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes offex-gate-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes offex-gate-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(217, 130, 24, 0.5);
+  }
+  70% {
+    box-shadow: 0 0 0 7px rgba(217, 130, 24, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(217, 130, 24, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .offex-gate,
+  .offex-gate__card,
+  .offex-gate__dot {
+    animation: none;
+  }
+
+  .offex-gate__cta {
+    transition: none;
+  }
+}
+
+</style>
+<script id="offex-gate-js">
+/* Offex site gate — "site temporarily down" notice with the app download.
+ *
+ * App-only mode: while the gate is on, the site cannot be used in a browser
+ * at all. The overlay covers the whole viewport, the page behind it cannot be
+ * clicked, scrolled or focused, and there is no way to close it from the UI
+ * (no close button, no backdrop click, no Escape). The only actions are
+ * "Download the app" and the Instagram contact link.
+ *
+ * ONE SWITCH: set OFFEX_GATE to false (and redeploy) to bring the normal
+ * site back on every page instantly. Nothing else needs to change.
+ *
+ * The gate is purely visual/pointer-based: it is appended to <body> as a
+ * sibling of the page, so all page HTML and text stay in the document and
+ * stay readable by crawlers. Nothing is removed, hidden with display:none,
+ * redirected or marked noindex.
+ */
+(function () {
+  "use strict";
+
+  /* ---- configuration -------------------------------------------------- */
+  var OFFEX_GATE = true;                        /* master switch        */
+  var APK_URL = "/OffexStudio.apk";
+  var APK_NAME = "OffexStudio.apk";
+  var IG_URL = "https://instagram.com/offexyt";
+  var IG_HANDLE = "@offexyt";
+
+  if (!OFFEX_GATE) return;
+  if (window.__offexGateMounted) return;
+  window.__offexGateMounted = true;
+
+  function el(tag, className, text) {
+    var node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text) node.textContent = text;
+    return node;
+  }
+
+  function buildGate() {
+    var root = el("div", "offex-gate");
+    root.id = "offex-gate";
+    root.setAttribute("role", "dialog");
+    root.setAttribute("aria-modal", "true");
+    root.setAttribute("aria-labelledby", "offex-gate-title");
+    root.setAttribute("aria-describedby", "offex-gate-desc");
+    /* Inline safety net: the gate stays full-screen and on top even if the
+       shared stylesheet fails to load. Everything else comes from gate.css. */
+    root.style.cssText =
+      "position:fixed;top:0;right:0;bottom:0;left:0;width:100%;height:100%;" +
+      "z-index:2147483000;display:flex;align-items:center;justify-content:center;padding:16px;";
+
+    var card = el("div", "offex-gate__card");
+
+    var eyebrow = el("p", "offex-gate__eyebrow");
+    eyebrow.appendChild(el("span", "offex-gate__dot"));
+    eyebrow.appendChild(document.createTextNode("Maintenance notice"));
+
+    var title = el("h2", "offex-gate__title", "Site temporarily down");
+    title.id = "offex-gate-title";
+
+    var desc = el(
+      "p",
+      "offex-gate__text",
+      "Please download the app and enjoy \u2014 the same tools, no browser needed. The website stays offline until further notice."
+    );
+    desc.id = "offex-gate-desc";
+
+    var cta = el("a", "offex-gate__cta");
+    cta.href = APK_URL;
+    cta.setAttribute("download", APK_NAME);
+    cta.setAttribute("rel", "noopener");
+    cta.appendChild(el("span", "offex-gate__cta-label", "Download the app"));
+    cta.appendChild(
+      el("span", "offex-gate__cta-meta", "Android \u00b7 version 8.0 \u00b7 15.9 MB")
+    );
+
+    var note = el(
+      "p",
+      "offex-gate__note",
+      "Tap the button to install. Your browser may ask you to allow installs from this site."
+    );
+
+    var contact = el("div", "offex-gate__contact");
+    contact.appendChild(el("span", "offex-gate__contact-text", "Need help? Message us on Instagram"));
+    var ig = el("a", "offex-gate__ig", IG_HANDLE);
+    ig.href = IG_URL;
+    ig.target = "_blank";
+    ig.rel = "noopener noreferrer";
+    contact.appendChild(ig);
+
+    card.appendChild(eyebrow);
+    card.appendChild(title);
+    card.appendChild(desc);
+    card.appendChild(cta);
+    card.appendChild(note);
+    card.appendChild(contact);
+    root.appendChild(card);
+
+    /* Backdrop clicks are swallowed: nothing behind the gate is reachable. */
+    root.addEventListener(
+      "click",
+      function (event) {
+        if (event.target === root) {
+          event.preventDefault();
+          event.stopPropagation();
+        }
+      },
+      true
+    );
+
+    /* Touch scrolling outside the card is swallowed too, so the page behind
+       cannot be scrolled with a finger on mobile. */
+    root.addEventListener(
+      "touchmove",
+      function (event) {
+        var inCard = card.contains(event.target);
+        var scrollable = card.scrollHeight > card.clientHeight + 1;
+        if (!inCard || !scrollable) {
+          event.preventDefault();
+        }
+      },
+      { passive: false }
+    );
+
+    return { root: root, card: card, cta: cta, ig: ig };
+  }
+
+  function trapFocus(event, parts) {
+    if (event.key !== "Tab") return;
+    var first = parts.cta;
+    var last = parts.ig;
+    var active = document.activeElement;
+    if (event.shiftKey) {
+      if (active === first || !parts.root.contains(active)) {
+        event.preventDefault();
+        last.focus();
+      }
+    } else if (active === last || !parts.root.contains(active)) {
+      event.preventDefault();
+      first.focus();
+    }
+  }
+
+  function lockScroll() {
+    document.documentElement.classList.add("offex-gate-lock");
+    if (document.body) document.body.classList.add("offex-gate-lock");
+    /* Inline fallback for pages whose stylesheet loads late. */
+    document.documentElement.style.overflow = "hidden";
+    if (document.body) document.body.style.overflow = "hidden";
+  }
+
+  var parts = null;
+  var observer = null;
+
+  function mount() {
+    parts = buildGate();
+    document.body.appendChild(parts.root);
+    lockScroll();
+
+    /* Escape never closes the gate; it is captured before the page sees it. */
+    document.addEventListener(
+      "keydown",
+      function (event) {
+        if (event.key === "Escape" || event.key === "Esc" || event.keyCode === 27) {
+          event.preventDefault();
+          event.stopPropagation();
+          return;
+        }
+        trapFocus(event, parts);
+      },
+      true
+    );
+
+    /* Keep keyboard focus inside the gate. */
+    document.addEventListener(
+      "focusin",
+      function (event) {
+        if (parts.root.contains(event.target)) return;
+        try {
+          parts.cta.focus({ preventScroll: true });
+        } catch (err) {
+          /* focus is a nicety, not a requirement */
+        }
+      },
+      true
+    );
+
+    try {
+      parts.cta.focus({ preventScroll: true });
+    } catch (err) {
+      /* ignore */
+    }
+
+    /* If another script strips the overlay out or unlocks the page, restore it. */
+    if (window.MutationObserver) {
+      observer = new MutationObserver(function () {
+        if (!document.getElementById("offex-gate")) {
+          document.body.appendChild(parts.root);
+        }
+        lockScroll();
+      });
+      observer.observe(document.body, { childList: true });
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", mount);
+  } else {
+    mount();
+  }
+})();
+
+</script>
+</head>
+<body class="oa-body">
+<header class="oa-header">
+  <div class="oa-header-in">
+    <a class="oa-brand" href="/"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="10" x2="3" y2="14"/><line x1="7.5" y1="6" x2="7.5" y2="18"/><line x1="12" y1="2" x2="12" y2="22"/><line x1="16.5" y1="7" x2="16.5" y2="17"/><line x1="21" y1="4" x2="21" y2="20"/></svg></span>Offex Audio</a>
+    <nav class="oa-nav" aria-label="Primary">
+      <a href="/#removeTool">Remove Silence</a>
+      <a href="/#enhanceTool">Enhancer</a>
+      <a href="/#isolateTool">Voice / BGM</a>
+      <a href="/blog">Guides</a>
+      <a href="/about">About</a>
+      <div class="lang-switcher">
+        <label for="langSelect">Language</label>
+        <select id="langSelect" class="lang-select" aria-label="Language">
+          <option value="/" data-lang="en">English</option>
+          <option value="/hi/" data-lang="hi">हिन्दी</option>
+          <option value="/es/" data-lang="es">Español</option>
+          <option value="/pt/" data-lang="pt">Português</option>
+          <option value="/ar/" data-lang="ar">العربية</option>
+          <option value="/ru/" data-lang="ru">Русский</option>
+          <option value="/id/" data-lang="id">Bahasa Indonesia</option>
+          <option value="/fr/" data-lang="fr">Français</option>
+          <option value="/de/" data-lang="de">Deutsch</option>
+        </select>
+      </div>
+            <a class="cta" href="/">Open tools</a>
+    </nav>
+  </div>
+</header>
+<main class="oa-shell">
+<div class="oa-hero">
+  <span class="oa-kicker">Audio guide</span>
+  <h1>A Simple Podcast Editing Workflow for Beginners</h1>
+  <p class="lede">Offex Audio &middot; Practical audio-editing guide</p>
+</div>
+<article class="oa-card oa-prose">
+<p>Most new podcasters do not quit because their ideas run out. They quit because editing a single episode eats a whole evening, and they are never quite sure the result sounds right. The truth is that podcast editing is not one big mysterious task; it is a fixed sequence of small ones, and once you have a repeatable order, a forty-minute episode becomes a ninety-minute job instead of an all-nighter. This is that order, from raw recording to a published file, with the settings that make each stage work.</p>
+<h2>Set up for a clean recording first</h2>
+<p>Editing cannot fix a bad recording, so five minutes of setup saves an hour later.</p>
+<ul>
+<li><strong>Pick a quiet, soft room.</strong> A bedroom with a rug, curtains, and a bed beats a bare kitchen every time. Soft surfaces soak up reflections that make a voice sound boxy.</li>
+<li><strong>Mic position.</strong> Place the mic 10–15 cm from your mouth, slightly off-axis so plosives miss the capsule. Use a pop filter if you have one.</li>
+<li><strong>Gain.</strong> Aim for peaks around −12 to −6 dBFS. If you record too quietly, you will raise the noise floor when you boost later.</li>
+<li><strong>Record a few seconds of room tone.</strong> Sit still and silent for five seconds at the start. You will use this as a noise sample.</li>
+<li><strong>Record a separate track per person</strong> if you can. One file per host makes every later step easier.</li>
+</ul>
+<p>If you are recording over the internet, have each person record locally rather than relying on the call software, which compresses audio heavily. A local file at 48 kHz and 24-bit is plenty.</p>
+<h2>Stage 1: the rough cut</h2>
+<p>Do not polish anything yet. Your first job is to make the episode the right length and the right shape.</p>
+<ol>
+<li><strong>Listen once at normal speed</strong> and drop markers wherever something goes wrong — a flubbed sentence, a long tangent, a phone buzzing.</li>
+<li><strong>Cut the big mistakes</strong>, but be ruthless about tangents. If a story adds nothing, remove it now while the structure is still flexible.</li>
+<li><strong>Trim the starts and ends</strong> so the file opens on speech and closes shortly after the last word.</li>
+<li><strong>Do not fix small ums and breaths yet.</strong> That is a different pass, and mixing the two makes both slower.</li>
+</ol>
+<p>The goal of the rough cut is content, not sound. Resist the urge to adjust levels here.</p>
+<h2>Stage 2: remove silence and tighten the pacing</h2>
+<p>Now you make the episode <em>feel</em> tighter. Dead air is the biggest reason a podcast drags.</p>
+<p>Use a silence-removal pass rather than deleting every gap by hand. Set the <strong>threshold a few dB above your noise floor</strong> — if room tone sits at −55 dBFS, start around −45 dBFS. Set the <strong>minimum duration to about 400 ms</strong> so you only catch genuine gaps, not the small beats between words. Keep <strong>80–150 ms of padding</strong> on each side so the tails of words survive, and add short <strong>10–20 ms crossfades</strong> so cuts do not click.</p>
+<p>Then listen back and loosen anything that sounds rushed. A half-second pause before a punchline is not wasted time; it is the setup. You want to remove <em>unintentional</em> silence, not the rhythm of speech.</p>
+<h2>Stage 3: clean the noise</h2>
+<p>Apply noise reduction after you have trimmed, because the tool now sees less material to work with.</p>
+<ol>
+<li><strong>High-pass filter</strong> at 80–100 Hz for a male voice, 100–120 Hz for a female voice. This removes rumble and desk thumps with no effect on clarity.</li>
+<li><strong>Notch any hum</strong> at 50 Hz (mains frequency in India) and its harmonics at 100 and 150 Hz if a buzz survives.</li>
+<li><strong>Learn a noise profile</strong> from your room-tone clip, then reduce by a gentle <strong>6–10 dB</strong>. This is the number beginners get wrong; pushing to 20 dB is what creates that underwater, robotic voice.</li>
+<li><strong>Gate lightly</strong> in the pauses — threshold just above the noise floor, with a hold of 100–200 ms and a smooth release — so the gaps go truly quiet without chopping words.</li>
+</ol>
+<p>If the recording was made in a noisy place, an AI denoiser handles the hard cases with almost no setup. Offex Audio's free online cleaner removes background noise from voice recordings without installing anything, which is handy for a quick rescue before the full edit.</p>
+<h2>Stage 4: shape the voice with EQ and compression</h2>
+<p>Now you make it sound professional. Two tools do most of the work.</p>
+<p><strong>EQ.</strong> A simple three-band approach is enough for speech:</p>
+<ul>
+<li><strong>High-pass at 80–100 Hz</strong> (if you have not already).</li>
+<li><strong>Cut 2–4 dB around 200–400 Hz</strong> if the voice sounds muddy or "cardboardy."</li>
+<li><strong>Boost 2–4 dB around 3–5 kHz</strong> for presence and intelligibility.</li>
+<li><strong>Gentle cut around 6–8 kHz</strong> if sibilance — hard "s" sounds — is harsh.</li>
+</ul>
+<p><strong>Compression.</strong> This evens out the loud and quiet parts so the listener is not constantly reaching for the volume. Start with a <strong>ratio of 3:1, a threshold that gives 4–6 dB of gain reduction</strong>, a <strong>fast attack around 10–20 ms</strong>, and a <strong>release around 100–200 ms</strong>. Follow it with a makeup gain so the level returns to where it started. If you can hear the compressor working, you have overdone it.</p>
+<p>For a two-person show, apply the same chain to each voice track so they match. Do not compress the whole mix together — that ties the two voices to each other.</p>
+<h2>Stage 5: set consistent levels and loudness</h2>
+<p>Consistency across episodes matters more than absolute loudness. Podcasts are commonly delivered around <strong>−16 LUFS</strong> integrated (Apple and Spotify target roughly this range; −14 LUFS is a fine target for YouTube). True peak should stay below <strong>−1 dBTP</strong> to avoid distortion after lossy encoding.</p>
+<p>Use a loudness meter to check, not your ears alone. Two rules:</p>
+<ul>
+<li><strong>Match episode to episode.</strong> Listeners should never adjust volume when your next episode starts.</li>
+<li><strong>Keep dialogue roughly even.</strong> If one host is 4 dB louder than the other, fix it on the individual tracks before the final mix.</li>
+</ul>
+<h2>Stage 6: add music and export</h2>
+<p>If you use an intro and outro, keep the music <strong>12–18 dB below the voice</strong> so it never fights the speech. Fade it out under the first words. If you have a voice-over-music file you want split, stem separation can pull the two apart cleanly.</p>
+<p>Export as a <strong>WAV at 48 kHz, 24-bit</strong> as your archive master, then make an <strong>MP3 at 128 kbps or higher</strong> (192 kbps is safer) for publishing. Name the file clearly with the episode number and date so you can find it later.</p>
+<h2>Conclusion</h2>
+<p>A repeatable workflow is what turns podcast editing from a chore into a routine. Record cleanly, cut the content, remove the dead air, clean the noise, shape the voice, set the levels, and export. Each stage has one job, and doing them in this order means you never fight a problem twice. Do it a few times and the sequence becomes muscle memory — and you get your evenings back. Start with the recording setup and the silence pass, since those two alone fix the majority of what makes a beginner podcast sound like a beginner podcast.</p>
+<h2>Frequently asked questions</h2>
+<div class="oa-faq"><details><summary>How long should editing one podcast episode take?</summary><p>With a repeatable workflow, a one-hour conversation usually edits down in under an hour once you stop re-deciding every step. Trim silence, clean noise, level, then export.</p></details><details><summary>Do I need paid software to edit a podcast?</summary><p>No. You can remove silence, clean background noise and prepare files with free browser tools, then use any editor for final polish if you want more control.</p></details><details><summary>What order should I edit in?</summary><p>Trim dead air first, then reduce steady noise, then balance loudness between speakers, and export last. Doing noise removal after levelling undoes your level work.</p></details></div>
+<p style="margin-top:26px"><a class="oa-btn primary" href="/">Try the free audio tools &rarr;</a></p>
+<h2>Related guides and tools</h2>
+<div class="oa-grid"><a class="oa-tile" href="/remove-silence-from-audio-guide"><h3>Remove silence from audio</h3><p>Cut dead air without losing natural pauses.</p></a><a class="oa-tile" href="/podcast-format-settings"><h3>Best podcast audio settings</h3><p>Choose the right bitrate, sample rate and channels.</p></a><a class="oa-tile" href="/#removeTool"><h3>Remove Silence tool</h3><p>Start the edit by trimming pauses on our server.</p></a></div>
+</article>
+</main>
+<footer class="oa-footer">
+  <div class="cols">
+    <div>
+      <a class="oa-brand" href="/"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="10" x2="3" y2="14"/><line x1="7.5" y1="6" x2="7.5" y2="18"/><line x1="12" y1="2" x2="12" y2="22"/><line x1="16.5" y1="7" x2="16.5" y2="17"/><line x1="21" y1="4" x2="21" y2="20"/></svg></span>Offex Audio</a>
+      <p style="margin-top:12px;max-width:36ch">Free online audio tools: remove silence, clean noisy voice recordings and separate voice from music. No install, no signup.</p>
+    </div>
+    <div><h4>Tools</h4>
+      <a href="/#removeTool">Remove Silence</a>
+      <a href="/#enhanceTool">Audio Enhancer</a>
+      <a href="/#isolateTool">Voice / BGM Isolation</a>
+      <a href="/">Open the tools</a>
+    </div>
+    <div><h4>Guides</h4>
+      <a href="/remove-silence-from-audio-guide">Remove silence from audio</a>
+      <a href="/clean-background-noise-voice-recordings">Clean background noise</a>
+      <a href="/remove-echo-reverb">Remove echo &amp; reverb</a>
+      <a href="/record-clean-voice">Record clean voice</a>
+      <a href="/blog">All guides</a>
+    </div>
+    <div><h4>Site</h4>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms</a>
+      <a href="/app-ui">App version</a>
+      <a href="https://www.instagram.com/offexyt" target="_blank" rel="noopener noreferrer">@offexyt</a>
+    </div>
+  </div>
+  <div class="base"><span>&copy; 2026 Offex Audio &middot; Free online audio tools</span><span>Made by Deepu</span></div>
+</footer>
+<script>
+(function(){if(!("serviceWorker" in navigator))return;try{
+navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){try{r.unregister();}catch(e){}});}).catch(function(){});
+}catch(e){}})();
+</script>
+<script src="/lang-switch.js" defer></script>
+</body></html>

@@ -1,0 +1,645 @@
+<!doctype html><html lang="en" data-lang="en"><head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9424904813990636" crossorigin="anonymous"></script>
+<meta name="google-adsense-account" content="ca-pub-9424904813990636">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://offex.cyou/remove-silence-from-audio-guide">
+<meta name="description" content="Remove silence from MP3 and WAV files without losing natural pauses. A practical, free guide to trimming dead air from podcasts, voiceovers and lectures.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#05060d">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Remove Silence From Audio (Free, Online)">
+<meta property="og:description" content="Remove silence from MP3 and WAV files without losing natural pauses. A practical, free guide to trimming dead air from podcasts, voiceovers and lectures.">
+<meta property="og:url" content="https://offex.cyou/remove-silence-from-audio-guide">
+<meta property="og:site_name" content="Offex Audio">
+<meta property="og:image" content="https://offex.cyou/images/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Remove Silence From Audio (Free, Online)">
+<meta name="twitter:description" content="Remove silence from MP3 and WAV files without losing natural pauses. A practical, free guide to trimming dead air from podcasts, voiceovers and lectures.">
+<meta name="twitter:image" content="https://offex.cyou/images/og-cover.png">
+<title>How to Remove Silence From Audio (Free, Online)</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=5">
+<link rel="stylesheet" href="/premium.css?v=5">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to Remove Silence From Audio (Free, Online)","description":"Remove silence from MP3 and WAV files without losing natural pauses. A practical, free guide to trimming dead air from podcasts, voiceovers and lectures.","inLanguage":"en","author":{"@type":"Person","name":"Deepu"},"publisher":{"@type":"Organization","name":"Offex Audio"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://offex.cyou/remove-silence-from-audio-guide"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does removing silence hurt the natural feel of a recording?","acceptedAnswer":{"@type":"Answer","text":"Not if you keep a short pause at each cut. Keeping about 0.2 to 0.4 seconds of every silence preserves the rhythm of speech, so the result sounds edited but still human."}},{"@type":"Question","name":"Can I remove silence from audio for free online?","acceptedAnswer":{"@type":"Answer","text":"Yes. The Remove Silence tool on the Offex Audio home page runs on our secure server, so you can trim dead air from an MP3 or WAV without installing anything."}},{"@type":"Question","name":"Will cutting silence change my audio quality?","acceptedAnswer":{"@type":"Answer","text":"The tool decodes your file, removes the quiet sections and re-encodes the result. Choosing WAV output keeps the highest quality, while MP3 is smaller and easier to share."}}]}</script>
+  
+  
+<style id="offex-gate-css">
+/* Offex site gate — shared styles for the "site temporarily down" notice.
+   Warm glass card over a dimmed, blurred backdrop. Mobile-first: built to
+   read cleanly from 360px up, and never wider than the viewport. */
+
+.offex-gate,
+.offex-gate *,
+.offex-gate *::before,
+.offex-gate *::after {
+  box-sizing: border-box;
+}
+
+.offex-gate {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 2147483000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  overflow: hidden;
+  background:
+    radial-gradient(120% 90% at 50% 0%, rgba(64, 38, 16, 0.9), rgba(20, 12, 6, 0.95) 72%),
+    rgba(18, 11, 6, 0.94);
+  -webkit-backdrop-filter: blur(12px) saturate(115%);
+  backdrop-filter: blur(12px) saturate(115%);
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  animation: offex-gate-fade 0.28s ease-out both;
+}
+
+.offex-gate-lock {
+  overflow: hidden;
+}
+
+.offex-gate__card {
+  position: relative;
+  width: 100%;
+  max-width: 430px;
+  max-height: calc(100vh - 32px);
+  max-height: calc(100dvh - 32px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  padding: 22px 18px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  border-radius: 22px;
+  background:
+    radial-gradient(140% 70% at 50% -10%, rgba(255, 214, 156, 0.75), rgba(255, 214, 156, 0) 62%),
+    linear-gradient(168deg, rgba(255, 253, 248, 0.97), rgba(255, 245, 232, 0.95) 55%, rgba(255, 238, 216, 0.96));
+  box-shadow:
+    0 24px 60px -18px rgba(46, 26, 10, 0.6),
+    0 1px 0 rgba(255, 255, 255, 0.8) inset,
+    0 0 0 1px rgba(205, 146, 82, 0.18) inset;
+  color: #33210f;
+  text-align: center;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  animation: offex-gate-rise 0.34s cubic-bezier(0.22, 0.9, 0.3, 1) both;
+}
+
+.offex-gate__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0 0 12px;
+  padding: 5px 11px;
+  border: 1px solid rgba(206, 142, 66, 0.35);
+  border-radius: 999px;
+  background: rgba(255, 236, 209, 0.75);
+  color: #9a5a12;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.offex-gate__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #d98218;
+  box-shadow: 0 0 0 0 rgba(217, 130, 24, 0.55);
+  animation: offex-gate-pulse 2.1s ease-out infinite;
+}
+
+.offex-gate__title {
+  margin: 0 0 10px;
+  color: #2c1a08;
+  font-size: 1.4rem;
+  font-weight: 800;
+  line-height: 1.18;
+  letter-spacing: -0.015em;
+}
+
+.offex-gate__text {
+  margin: 0 auto 18px;
+  max-width: 34ch;
+  color: #5b452c;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.offex-gate__cta {
+  display: block;
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 15px;
+  background: linear-gradient(180deg, #f2a44b 0%, #e08a22 48%, #c96f10 100%);
+  box-shadow:
+    0 10px 22px -10px rgba(150, 80, 8, 0.75),
+    0 1px 0 rgba(255, 255, 255, 0.55) inset,
+    0 -2px 0 rgba(120, 60, 4, 0.25) inset;
+  color: #ffffff;
+  text-decoration: none;
+  text-shadow: 0 1px 1px rgba(105, 52, 2, 0.35);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, filter 0.16s ease;
+}
+
+.offex-gate__cta-label {
+  display: block;
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+
+.offex-gate__cta-meta {
+  display: block;
+  margin-top: 3px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: rgba(255, 247, 236, 0.92);
+  text-shadow: none;
+}
+
+.offex-gate__cta:hover {
+  filter: brightness(1.03);
+}
+
+.offex-gate__cta:active {
+  transform: translateY(1px);
+  box-shadow:
+    0 6px 14px -10px rgba(150, 80, 8, 0.8),
+    0 1px 0 rgba(255, 255, 255, 0.4) inset;
+}
+
+.offex-gate__note {
+  margin: 10px 0 0;
+  color: #7d6549;
+  font-size: 0.76rem;
+  line-height: 1.45;
+}
+
+.offex-gate__contact {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(196, 146, 92, 0.28);
+  font-size: 0.83rem;
+  line-height: 1.5;
+  color: #6b5338;
+}
+
+.offex-gate__contact-text {
+  display: block;
+}
+
+.offex-gate__ig {
+  display: inline-block;
+  margin-top: 4px;
+  color: #b1600c;
+  font-weight: 800;
+  font-size: 0.95rem;
+  text-decoration: none;
+  border-bottom: 1.5px solid rgba(177, 96, 12, 0.35);
+}
+
+.offex-gate__ig:hover,
+.offex-gate__ig:focus {
+  color: #8f4a06;
+  border-bottom-color: rgba(143, 74, 6, 0.7);
+}
+
+.offex-gate__cta:focus-visible {
+  outline: none;
+  box-shadow:
+    0 0 0 3px rgba(143, 74, 6, 0.55),
+    0 10px 22px -10px rgba(150, 80, 8, 0.75),
+    0 1px 0 rgba(255, 255, 255, 0.55) inset;
+}
+
+.offex-gate__ig:focus-visible {
+  outline: 3px solid #8f4a06;
+  outline-offset: 2px;
+}
+
+@media (min-width: 520px) {
+  .offex-gate {
+    padding: 24px;
+  }
+
+  .offex-gate__card {
+    padding: 28px 26px 24px;
+    border-radius: 24px;
+  }
+
+  .offex-gate__title {
+    font-size: 1.62rem;
+  }
+
+  .offex-gate__text {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 359px) {
+  .offex-gate {
+    padding: 10px;
+  }
+
+  .offex-gate__card {
+    padding: 18px 14px 16px;
+  }
+
+  .offex-gate__title {
+    font-size: 1.24rem;
+  }
+}
+
+@keyframes offex-gate-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes offex-gate-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes offex-gate-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(217, 130, 24, 0.5);
+  }
+  70% {
+    box-shadow: 0 0 0 7px rgba(217, 130, 24, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(217, 130, 24, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .offex-gate,
+  .offex-gate__card,
+  .offex-gate__dot {
+    animation: none;
+  }
+
+  .offex-gate__cta {
+    transition: none;
+  }
+}
+
+</style>
+<script id="offex-gate-js">
+/* Offex site gate — "site temporarily down" notice with the app download.
+ *
+ * App-only mode: while the gate is on, the site cannot be used in a browser
+ * at all. The overlay covers the whole viewport, the page behind it cannot be
+ * clicked, scrolled or focused, and there is no way to close it from the UI
+ * (no close button, no backdrop click, no Escape). The only actions are
+ * "Download the app" and the Instagram contact link.
+ *
+ * ONE SWITCH: set OFFEX_GATE to false (and redeploy) to bring the normal
+ * site back on every page instantly. Nothing else needs to change.
+ *
+ * The gate is purely visual/pointer-based: it is appended to <body> as a
+ * sibling of the page, so all page HTML and text stay in the document and
+ * stay readable by crawlers. Nothing is removed, hidden with display:none,
+ * redirected or marked noindex.
+ */
+(function () {
+  "use strict";
+
+  /* ---- configuration -------------------------------------------------- */
+  var OFFEX_GATE = true;                        /* master switch        */
+  var APK_URL = "/OffexStudio.apk";
+  var APK_NAME = "OffexStudio.apk";
+  var IG_URL = "https://instagram.com/offexyt";
+  var IG_HANDLE = "@offexyt";
+
+  if (!OFFEX_GATE) return;
+  if (window.__offexGateMounted) return;
+  window.__offexGateMounted = true;
+
+  function el(tag, className, text) {
+    var node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text) node.textContent = text;
+    return node;
+  }
+
+  function buildGate() {
+    var root = el("div", "offex-gate");
+    root.id = "offex-gate";
+    root.setAttribute("role", "dialog");
+    root.setAttribute("aria-modal", "true");
+    root.setAttribute("aria-labelledby", "offex-gate-title");
+    root.setAttribute("aria-describedby", "offex-gate-desc");
+    /* Inline safety net: the gate stays full-screen and on top even if the
+       shared stylesheet fails to load. Everything else comes from gate.css. */
+    root.style.cssText =
+      "position:fixed;top:0;right:0;bottom:0;left:0;width:100%;height:100%;" +
+      "z-index:2147483000;display:flex;align-items:center;justify-content:center;padding:16px;";
+
+    var card = el("div", "offex-gate__card");
+
+    var eyebrow = el("p", "offex-gate__eyebrow");
+    eyebrow.appendChild(el("span", "offex-gate__dot"));
+    eyebrow.appendChild(document.createTextNode("Maintenance notice"));
+
+    var title = el("h2", "offex-gate__title", "Site temporarily down");
+    title.id = "offex-gate-title";
+
+    var desc = el(
+      "p",
+      "offex-gate__text",
+      "Please download the app and enjoy \u2014 the same tools, no browser needed. The website stays offline until further notice."
+    );
+    desc.id = "offex-gate-desc";
+
+    var cta = el("a", "offex-gate__cta");
+    cta.href = APK_URL;
+    cta.setAttribute("download", APK_NAME);
+    cta.setAttribute("rel", "noopener");
+    cta.appendChild(el("span", "offex-gate__cta-label", "Download the app"));
+    cta.appendChild(
+      el("span", "offex-gate__cta-meta", "Android \u00b7 version 8.0 \u00b7 15.9 MB")
+    );
+
+    var note = el(
+      "p",
+      "offex-gate__note",
+      "Tap the button to install. Your browser may ask you to allow installs from this site."
+    );
+
+    var contact = el("div", "offex-gate__contact");
+    contact.appendChild(el("span", "offex-gate__contact-text", "Need help? Message us on Instagram"));
+    var ig = el("a", "offex-gate__ig", IG_HANDLE);
+    ig.href = IG_URL;
+    ig.target = "_blank";
+    ig.rel = "noopener noreferrer";
+    contact.appendChild(ig);
+
+    card.appendChild(eyebrow);
+    card.appendChild(title);
+    card.appendChild(desc);
+    card.appendChild(cta);
+    card.appendChild(note);
+    card.appendChild(contact);
+    root.appendChild(card);
+
+    /* Backdrop clicks are swallowed: nothing behind the gate is reachable. */
+    root.addEventListener(
+      "click",
+      function (event) {
+        if (event.target === root) {
+          event.preventDefault();
+          event.stopPropagation();
+        }
+      },
+      true
+    );
+
+    /* Touch scrolling outside the card is swallowed too, so the page behind
+       cannot be scrolled with a finger on mobile. */
+    root.addEventListener(
+      "touchmove",
+      function (event) {
+        var inCard = card.contains(event.target);
+        var scrollable = card.scrollHeight > card.clientHeight + 1;
+        if (!inCard || !scrollable) {
+          event.preventDefault();
+        }
+      },
+      { passive: false }
+    );
+
+    return { root: root, card: card, cta: cta, ig: ig };
+  }
+
+  function trapFocus(event, parts) {
+    if (event.key !== "Tab") return;
+    var first = parts.cta;
+    var last = parts.ig;
+    var active = document.activeElement;
+    if (event.shiftKey) {
+      if (active === first || !parts.root.contains(active)) {
+        event.preventDefault();
+        last.focus();
+      }
+    } else if (active === last || !parts.root.contains(active)) {
+      event.preventDefault();
+      first.focus();
+    }
+  }
+
+  function lockScroll() {
+    document.documentElement.classList.add("offex-gate-lock");
+    if (document.body) document.body.classList.add("offex-gate-lock");
+    /* Inline fallback for pages whose stylesheet loads late. */
+    document.documentElement.style.overflow = "hidden";
+    if (document.body) document.body.style.overflow = "hidden";
+  }
+
+  var parts = null;
+  var observer = null;
+
+  function mount() {
+    parts = buildGate();
+    document.body.appendChild(parts.root);
+    lockScroll();
+
+    /* Escape never closes the gate; it is captured before the page sees it. */
+    document.addEventListener(
+      "keydown",
+      function (event) {
+        if (event.key === "Escape" || event.key === "Esc" || event.keyCode === 27) {
+          event.preventDefault();
+          event.stopPropagation();
+          return;
+        }
+        trapFocus(event, parts);
+      },
+      true
+    );
+
+    /* Keep keyboard focus inside the gate. */
+    document.addEventListener(
+      "focusin",
+      function (event) {
+        if (parts.root.contains(event.target)) return;
+        try {
+          parts.cta.focus({ preventScroll: true });
+        } catch (err) {
+          /* focus is a nicety, not a requirement */
+        }
+      },
+      true
+    );
+
+    try {
+      parts.cta.focus({ preventScroll: true });
+    } catch (err) {
+      /* ignore */
+    }
+
+    /* If another script strips the overlay out or unlocks the page, restore it. */
+    if (window.MutationObserver) {
+      observer = new MutationObserver(function () {
+        if (!document.getElementById("offex-gate")) {
+          document.body.appendChild(parts.root);
+        }
+        lockScroll();
+      });
+      observer.observe(document.body, { childList: true });
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", mount);
+  } else {
+    mount();
+  }
+})();
+
+</script>
+</head>
+<body class="oa-body">
+<header class="oa-header">
+  <div class="oa-header-in">
+    <a class="oa-brand" href="/"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="10" x2="3" y2="14"/><line x1="7.5" y1="6" x2="7.5" y2="18"/><line x1="12" y1="2" x2="12" y2="22"/><line x1="16.5" y1="7" x2="16.5" y2="17"/><line x1="21" y1="4" x2="21" y2="20"/></svg></span>Offex Audio</a>
+    <nav class="oa-nav" aria-label="Primary">
+      <a href="/#removeTool">Remove Silence</a>
+      <a href="/#enhanceTool">Enhancer</a>
+      <a href="/#isolateTool">Voice / BGM</a>
+      <a href="/blog">Guides</a>
+      <a href="/about">About</a>
+      <div class="lang-switcher">
+        <label for="langSelect">Language</label>
+        <select id="langSelect" class="lang-select" aria-label="Language">
+          <option value="/" data-lang="en">English</option>
+          <option value="/hi/" data-lang="hi">हिन्दी</option>
+          <option value="/es/" data-lang="es">Español</option>
+          <option value="/pt/" data-lang="pt">Português</option>
+          <option value="/ar/" data-lang="ar">العربية</option>
+          <option value="/ru/" data-lang="ru">Русский</option>
+          <option value="/id/" data-lang="id">Bahasa Indonesia</option>
+          <option value="/fr/" data-lang="fr">Français</option>
+          <option value="/de/" data-lang="de">Deutsch</option>
+        </select>
+      </div>
+            <a class="cta" href="/">Open tools</a>
+    </nav>
+  </div>
+</header>
+<main class="oa-shell">
+<div class="oa-hero">
+  <span class="oa-kicker">Audio guide</span>
+  <h1>How to Remove Silence From Audio Without Losing Natural Pauses</h1>
+  <p class="lede">Offex Audio &middot; Practical audio-editing guide</p>
+</div>
+<article class="oa-card oa-prose">
+<p>Every podcast, voiceover, and lecture recording is padded with dead air: the seconds before you start talking, the gaps between sentences, the pause while you check your notes. Left alone, that dead air makes a twenty-minute episode feel like thirty and quietly drains a listener's patience. But the fix most people reach for — aggressive silence removal — is also the fastest way to make a human voice sound like a robot reading a script. The goal is not to delete every quiet moment. It is to remove the <em>unintentional</em> ones while keeping the pauses that carry meaning. This guide explains how silence detection actually works and how to tune it so the result still breathes.</p>
+<h2>Why blanket silence removal sounds robotic</h2>
+<p>A pause is not empty. When a speaker stops, the room keeps going: a faint hum from the interface preamp, the hiss of the microphone, a little traffic through the wall. That continuous layer is called room tone, or the noise floor, and your ears use it to decide whether two sounds belong to the same space.</p>
+<p>When you cut a gap down to absolute digital zero, you create a tiny pocket of nothing in the middle of a room that otherwise has a floor. The jump from <em>hiss</em> to <em>silence</em> to <em>hiss</em> is an abrupt edge, and the brain registers it as a click or a gap even when it cannot name what is wrong. Do that a hundred times in an episode and the whole thing feels clipped and jittery.</p>
+<p>The other problem is rhythm. Human speech is built on pauses. A half-second beat before a punchline is not wasted time; it is the setup. Strip every gap to its minimum and you get a breathless wall of words that is technically shorter but emotionally flat. Listeners describe this as "rushed," even when the speaker's tempo never changed.</p>
+<h2>What silence actually looks like in a waveform</h2>
+<p>If you zoom into a "silent" passage in any editor, you will not see a flat line at zero. You will see a low, fuzzy band — the noise floor — sitting somewhere between −70 dBFS and −45 dBFS depending on your gear and room.</p>
+<p>That number matters because it becomes your detection threshold. A silence remover does not look for <em>zero</em>; it looks for audio that stays <em>below a level you choose</em> for <em>longer than a duration you choose</em>. Everything below the threshold for long enough gets trimmed. Get either number wrong and you either leave dead air in or cut into speech.</p>
+<p>A useful rule: measure your noise floor first, then set the threshold roughly 6 to 10 dB above it. If your room tone sits at −55 dBFS, a threshold around −45 dBFS will catch the pauses without triggering on quiet consonants. Set it at −60 and the tool will happily cut through soft "s" and "f" sounds; set it at −35 and you will leave half the gaps in place.</p>
+<h2>The three settings that actually matter</h2>
+<p>Most silence-removal tools look complicated, but only three parameters change the result in a way you can hear.</p>
+<h3>Threshold (dBFS)</h3>
+<p>This is the level below which audio counts as silence. Too high and you eat quiet speech; too low and nothing gets removed. Start at −45 dBFS for a cleanly recorded voice and adjust from there. For a noisy recording, raise it to −40 or even −38 so the tool ignores the rumble, then fix the noise separately rather than fighting both problems with one setting.</p>
+<h3>Minimum duration (ms or seconds)</h3>
+<p>This is how long the quiet has to last before it is trimmed. This single number decides whether the edit feels natural or mechanical.</p>
+<ul>
+<li><strong>Below 200 ms:</strong> cuts between words and inside sentences. Never do this on speech.</li>
+<li><strong>300–500 ms:</strong> the sweet spot for conversational speech. It removes genuine dead air while leaving the small beats between phrases.</li>
+<li><strong>800 ms and up:</strong> only removes long, obvious gaps. Good for lectures and interviews with slow, deliberate speakers.</li>
+</ul>
+<p>For a typical interview, a threshold of −45 dBFS with a minimum duration of 400 ms is a strong starting point. It cleans the space between answers without touching the pause a guest takes to think.</p>
+<h3>Keep padding and crossfades</h3>
+<p>Good tools let you keep a short amount of audio <em>before and after</em> each detected gap — usually called padding or a "keep" value. Set it to 80–150 ms. That small cushion preserves the natural tail of the last word and the breath before the next one, so the cut lands in the quiet rather than clipping the speech.</p>
+<p>If your tool offers crossfades at edit points, use them. A 10–20 ms fade on each side of a cut removes the click that a hard splice leaves behind. It is invisible to the listener and it is the difference between a professional trim and an amateur one.</p>
+<h2>A step-by-step silence pass</h2>
+<ol>
+<li><strong>Listen to a raw sample first.</strong> Play the first two minutes and note where the gaps actually are. You are training your ear, and you will catch problems the tool cannot.</li>
+<li><strong>Measure the noise floor.</strong> Find a stretch with no speech and read its level. This is your reference.</li>
+<li><strong>Set the threshold 6–10 dB above that floor.</strong> For a −55 dBFS room, start at −45 dBFS.</li>
+<li><strong>Set minimum duration to 400 ms.</strong> Adjust to 300 ms for fast talkers, 600 ms for slower ones.</li>
+<li><strong>Set padding to about 100 ms</strong> on both sides so words are not clipped.</li>
+<li><strong>Enable short crossfades</strong> (10–20 ms) at the cut points.</li>
+<li><strong>Render a copy and listen end to end.</strong> Do not trust the waveform; trust your ears on a real playback.</li>
+<li><strong>Undo and loosen the settings if anything sounds rushed.</strong> It is almost always better to leave a little dead air than to cut a meaningful pause.</li>
+</ol>
+<h2>Where to be careful</h2>
+<p>Silence removal is not the right tool for every recording. Music beds, ambient scenes, and anything with sustained low-level texture should be left alone — trimming there will pump and stutter. Comedy and storytelling depend on timing, so run a gentler pass and listen carefully to the beats around jokes.</p>
+<p>Also remember that silence removal is a <em>timing</em> edit, not a <em>noise</em> fix. If your gaps are loud because of a fridge hum or a computer fan, lowering the threshold will not help; you will just be trimming louder "silence." Clean the noise first, then remove the silence. Doing it in that order keeps each tool doing one job.</p>
+<h2>Conclusion</h2>
+<p>Removing silence well is an exercise in restraint. The settings are simple — threshold, minimum duration, padding — but the judgement behind them is what separates a clean edit from a choppy one. Measure your noise floor, set your threshold a few dB above it, keep gaps at 400 ms and up, and always preserve a little padding so words survive intact. Do that and you will shorten your audio without making it sound shorter. If you want to try it without installing anything, Offex Audio's free online tool removes silence from audio on our secure server, so you can dial in the threshold and duration and hear the result immediately.</p>
+<h2>Frequently asked questions</h2>
+<div class="oa-faq"><details><summary>Does removing silence hurt the natural feel of a recording?</summary><p>Not if you keep a short pause at each cut. Keeping about 0.2 to 0.4 seconds of every silence preserves the rhythm of speech, so the result sounds edited but still human.</p></details><details><summary>Can I remove silence from audio for free online?</summary><p>Yes. The Remove Silence tool on the Offex Audio home page runs on our secure server, so you can trim dead air from an MP3 or WAV without installing anything.</p></details><details><summary>Will cutting silence change my audio quality?</summary><p>The tool decodes your file, removes the quiet sections and re-encodes the result. Choosing WAV output keeps the highest quality, while MP3 is smaller and easier to share.</p></details></div>
+<p style="margin-top:26px"><a class="oa-btn primary" href="/">Try the free audio tools &rarr;</a></p>
+<h2>Related guides and tools</h2>
+<div class="oa-grid"><a class="oa-tile" href="/clean-background-noise-voice-recordings"><h3>Clean background noise</h3><p>Reduce hiss, hum and room tone before or after trimming silence.</p></a><a class="oa-tile" href="/podcast-editing-workflow-for-beginners"><h3>Podcast editing workflow</h3><p>Where silence removal fits in a simple end-to-end episode edit.</p></a><a class="oa-tile" href="/#removeTool"><h3>Remove Silence tool</h3><p>Try it free on our secure server — no signup needed.</p></a></div>
+</article>
+</main>
+<footer class="oa-footer">
+  <div class="cols">
+    <div>
+      <a class="oa-brand" href="/"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="10" x2="3" y2="14"/><line x1="7.5" y1="6" x2="7.5" y2="18"/><line x1="12" y1="2" x2="12" y2="22"/><line x1="16.5" y1="7" x2="16.5" y2="17"/><line x1="21" y1="4" x2="21" y2="20"/></svg></span>Offex Audio</a>
+      <p style="margin-top:12px;max-width:36ch">Free online audio tools: remove silence, clean noisy voice recordings and separate voice from music. No install, no signup.</p>
+    </div>
+    <div><h4>Tools</h4>
+      <a href="/#removeTool">Remove Silence</a>
+      <a href="/#enhanceTool">Audio Enhancer</a>
+      <a href="/#isolateTool">Voice / BGM Isolation</a>
+      <a href="/">Open the tools</a>
+    </div>
+    <div><h4>Guides</h4>
+      <a href="/remove-silence-from-audio-guide">Remove silence from audio</a>
+      <a href="/clean-background-noise-voice-recordings">Clean background noise</a>
+      <a href="/remove-echo-reverb">Remove echo &amp; reverb</a>
+      <a href="/record-clean-voice">Record clean voice</a>
+      <a href="/blog">All guides</a>
+    </div>
+    <div><h4>Site</h4>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms</a>
+      <a href="/app-ui">App version</a>
+      <a href="https://www.instagram.com/offexyt" target="_blank" rel="noopener noreferrer">@offexyt</a>
+    </div>
+  </div>
+  <div class="base"><span>&copy; 2026 Offex Audio &middot; Free online audio tools</span><span>Made by Deepu</span></div>
+</footer>
+<script>
+(function(){if(!("serviceWorker" in navigator))return;try{
+navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){try{r.unregister();}catch(e){}});}).catch(function(){});
+}catch(e){}})();
+</script>
+<script src="/lang-switch.js" defer></script>
+</body></html>

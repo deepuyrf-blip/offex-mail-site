@@ -1,0 +1,652 @@
+<!doctype html><html lang="en" data-lang="en"><head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9424904813990636" crossorigin="anonymous"></script>
+<meta name="google-adsense-account" content="ca-pub-9424904813990636">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://offex.cyou/clean-background-noise-voice-recordings">
+<meta name="description" content="Five practical ways to remove background noise from voice recordings — room tone, fan hum, hiss and hiss-free hiss. Free online tool plus editing tips.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#05060d">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Clean Background Noise From Voice Recordings (5 Ways)">
+<meta property="og:description" content="Five practical ways to remove background noise from voice recordings — room tone, fan hum, hiss and hiss-free hiss. Free online tool plus editing tips.">
+<meta property="og:url" content="https://offex.cyou/clean-background-noise-voice-recordings">
+<meta property="og:site_name" content="Offex Audio">
+<meta property="og:image" content="https://offex.cyou/images/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Clean Background Noise From Voice Recordings (5 Ways)">
+<meta name="twitter:description" content="Five practical ways to remove background noise from voice recordings — room tone, fan hum, hiss and hiss-free hiss. Free online tool plus editing tips.">
+<meta name="twitter:image" content="https://offex.cyou/images/og-cover.png">
+<title>Clean Background Noise From Voice Recordings (5 Ways)</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=5">
+<link rel="stylesheet" href="/premium.css?v=5">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Clean Background Noise From Voice Recordings (5 Ways)","description":"Five practical ways to remove background noise from voice recordings — room tone, fan hum, hiss and hiss-free hiss. Free online tool plus editing tips.","inLanguage":"en","author":{"@type":"Person","name":"Deepu"},"publisher":{"@type":"Organization","name":"Offex Audio"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://offex.cyou/clean-background-noise-voice-recordings"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the fastest way to remove background noise from a voice recording?","acceptedAnswer":{"@type":"Answer","text":"A one-pass cleanup with an adaptive noise gate and a gentle high-pass filter removes most fan, hum and hiss. The Enhance Audio tool on the Offex Audio home page does this on our secure server in Light, Balanced or Strong mode."}},{"@type":"Question","name":"Does noise removal make voices sound robotic?","acceptedAnswer":{"@type":"Answer","text":"Aggressive settings can. Start with a light or balanced pass, compare against the original at the same loudness, and only go stronger if the noise is still distracting."}},{"@type":"Question","name":"Should I remove noise before or after removing silence?","acceptedAnswer":{"@type":"Answer","text":"Clean the noise first, then trim silence. If you cut silence first, the gate has less context to work out where the noise floor sits, and the result can pump."}}]}</script>
+  
+  
+<style id="offex-gate-css">
+/* Offex site gate — shared styles for the "site temporarily down" notice.
+   Warm glass card over a dimmed, blurred backdrop. Mobile-first: built to
+   read cleanly from 360px up, and never wider than the viewport. */
+
+.offex-gate,
+.offex-gate *,
+.offex-gate *::before,
+.offex-gate *::after {
+  box-sizing: border-box;
+}
+
+.offex-gate {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 2147483000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  overflow: hidden;
+  background:
+    radial-gradient(120% 90% at 50% 0%, rgba(64, 38, 16, 0.9), rgba(20, 12, 6, 0.95) 72%),
+    rgba(18, 11, 6, 0.94);
+  -webkit-backdrop-filter: blur(12px) saturate(115%);
+  backdrop-filter: blur(12px) saturate(115%);
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  animation: offex-gate-fade 0.28s ease-out both;
+}
+
+.offex-gate-lock {
+  overflow: hidden;
+}
+
+.offex-gate__card {
+  position: relative;
+  width: 100%;
+  max-width: 430px;
+  max-height: calc(100vh - 32px);
+  max-height: calc(100dvh - 32px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  padding: 22px 18px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  border-radius: 22px;
+  background:
+    radial-gradient(140% 70% at 50% -10%, rgba(255, 214, 156, 0.75), rgba(255, 214, 156, 0) 62%),
+    linear-gradient(168deg, rgba(255, 253, 248, 0.97), rgba(255, 245, 232, 0.95) 55%, rgba(255, 238, 216, 0.96));
+  box-shadow:
+    0 24px 60px -18px rgba(46, 26, 10, 0.6),
+    0 1px 0 rgba(255, 255, 255, 0.8) inset,
+    0 0 0 1px rgba(205, 146, 82, 0.18) inset;
+  color: #33210f;
+  text-align: center;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  animation: offex-gate-rise 0.34s cubic-bezier(0.22, 0.9, 0.3, 1) both;
+}
+
+.offex-gate__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0 0 12px;
+  padding: 5px 11px;
+  border: 1px solid rgba(206, 142, 66, 0.35);
+  border-radius: 999px;
+  background: rgba(255, 236, 209, 0.75);
+  color: #9a5a12;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.offex-gate__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #d98218;
+  box-shadow: 0 0 0 0 rgba(217, 130, 24, 0.55);
+  animation: offex-gate-pulse 2.1s ease-out infinite;
+}
+
+.offex-gate__title {
+  margin: 0 0 10px;
+  color: #2c1a08;
+  font-size: 1.4rem;
+  font-weight: 800;
+  line-height: 1.18;
+  letter-spacing: -0.015em;
+}
+
+.offex-gate__text {
+  margin: 0 auto 18px;
+  max-width: 34ch;
+  color: #5b452c;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.offex-gate__cta {
+  display: block;
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 15px;
+  background: linear-gradient(180deg, #f2a44b 0%, #e08a22 48%, #c96f10 100%);
+  box-shadow:
+    0 10px 22px -10px rgba(150, 80, 8, 0.75),
+    0 1px 0 rgba(255, 255, 255, 0.55) inset,
+    0 -2px 0 rgba(120, 60, 4, 0.25) inset;
+  color: #ffffff;
+  text-decoration: none;
+  text-shadow: 0 1px 1px rgba(105, 52, 2, 0.35);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, filter 0.16s ease;
+}
+
+.offex-gate__cta-label {
+  display: block;
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+
+.offex-gate__cta-meta {
+  display: block;
+  margin-top: 3px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: rgba(255, 247, 236, 0.92);
+  text-shadow: none;
+}
+
+.offex-gate__cta:hover {
+  filter: brightness(1.03);
+}
+
+.offex-gate__cta:active {
+  transform: translateY(1px);
+  box-shadow:
+    0 6px 14px -10px rgba(150, 80, 8, 0.8),
+    0 1px 0 rgba(255, 255, 255, 0.4) inset;
+}
+
+.offex-gate__note {
+  margin: 10px 0 0;
+  color: #7d6549;
+  font-size: 0.76rem;
+  line-height: 1.45;
+}
+
+.offex-gate__contact {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(196, 146, 92, 0.28);
+  font-size: 0.83rem;
+  line-height: 1.5;
+  color: #6b5338;
+}
+
+.offex-gate__contact-text {
+  display: block;
+}
+
+.offex-gate__ig {
+  display: inline-block;
+  margin-top: 4px;
+  color: #b1600c;
+  font-weight: 800;
+  font-size: 0.95rem;
+  text-decoration: none;
+  border-bottom: 1.5px solid rgba(177, 96, 12, 0.35);
+}
+
+.offex-gate__ig:hover,
+.offex-gate__ig:focus {
+  color: #8f4a06;
+  border-bottom-color: rgba(143, 74, 6, 0.7);
+}
+
+.offex-gate__cta:focus-visible {
+  outline: none;
+  box-shadow:
+    0 0 0 3px rgba(143, 74, 6, 0.55),
+    0 10px 22px -10px rgba(150, 80, 8, 0.75),
+    0 1px 0 rgba(255, 255, 255, 0.55) inset;
+}
+
+.offex-gate__ig:focus-visible {
+  outline: 3px solid #8f4a06;
+  outline-offset: 2px;
+}
+
+@media (min-width: 520px) {
+  .offex-gate {
+    padding: 24px;
+  }
+
+  .offex-gate__card {
+    padding: 28px 26px 24px;
+    border-radius: 24px;
+  }
+
+  .offex-gate__title {
+    font-size: 1.62rem;
+  }
+
+  .offex-gate__text {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 359px) {
+  .offex-gate {
+    padding: 10px;
+  }
+
+  .offex-gate__card {
+    padding: 18px 14px 16px;
+  }
+
+  .offex-gate__title {
+    font-size: 1.24rem;
+  }
+}
+
+@keyframes offex-gate-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes offex-gate-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes offex-gate-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(217, 130, 24, 0.5);
+  }
+  70% {
+    box-shadow: 0 0 0 7px rgba(217, 130, 24, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(217, 130, 24, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .offex-gate,
+  .offex-gate__card,
+  .offex-gate__dot {
+    animation: none;
+  }
+
+  .offex-gate__cta {
+    transition: none;
+  }
+}
+
+</style>
+<script id="offex-gate-js">
+/* Offex site gate — "site temporarily down" notice with the app download.
+ *
+ * App-only mode: while the gate is on, the site cannot be used in a browser
+ * at all. The overlay covers the whole viewport, the page behind it cannot be
+ * clicked, scrolled or focused, and there is no way to close it from the UI
+ * (no close button, no backdrop click, no Escape). The only actions are
+ * "Download the app" and the Instagram contact link.
+ *
+ * ONE SWITCH: set OFFEX_GATE to false (and redeploy) to bring the normal
+ * site back on every page instantly. Nothing else needs to change.
+ *
+ * The gate is purely visual/pointer-based: it is appended to <body> as a
+ * sibling of the page, so all page HTML and text stay in the document and
+ * stay readable by crawlers. Nothing is removed, hidden with display:none,
+ * redirected or marked noindex.
+ */
+(function () {
+  "use strict";
+
+  /* ---- configuration -------------------------------------------------- */
+  var OFFEX_GATE = true;                        /* master switch        */
+  var APK_URL = "/OffexStudio.apk";
+  var APK_NAME = "OffexStudio.apk";
+  var IG_URL = "https://instagram.com/offexyt";
+  var IG_HANDLE = "@offexyt";
+
+  if (!OFFEX_GATE) return;
+  if (window.__offexGateMounted) return;
+  window.__offexGateMounted = true;
+
+  function el(tag, className, text) {
+    var node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text) node.textContent = text;
+    return node;
+  }
+
+  function buildGate() {
+    var root = el("div", "offex-gate");
+    root.id = "offex-gate";
+    root.setAttribute("role", "dialog");
+    root.setAttribute("aria-modal", "true");
+    root.setAttribute("aria-labelledby", "offex-gate-title");
+    root.setAttribute("aria-describedby", "offex-gate-desc");
+    /* Inline safety net: the gate stays full-screen and on top even if the
+       shared stylesheet fails to load. Everything else comes from gate.css. */
+    root.style.cssText =
+      "position:fixed;top:0;right:0;bottom:0;left:0;width:100%;height:100%;" +
+      "z-index:2147483000;display:flex;align-items:center;justify-content:center;padding:16px;";
+
+    var card = el("div", "offex-gate__card");
+
+    var eyebrow = el("p", "offex-gate__eyebrow");
+    eyebrow.appendChild(el("span", "offex-gate__dot"));
+    eyebrow.appendChild(document.createTextNode("Maintenance notice"));
+
+    var title = el("h2", "offex-gate__title", "Site temporarily down");
+    title.id = "offex-gate-title";
+
+    var desc = el(
+      "p",
+      "offex-gate__text",
+      "Please download the app and enjoy \u2014 the same tools, no browser needed. The website stays offline until further notice."
+    );
+    desc.id = "offex-gate-desc";
+
+    var cta = el("a", "offex-gate__cta");
+    cta.href = APK_URL;
+    cta.setAttribute("download", APK_NAME);
+    cta.setAttribute("rel", "noopener");
+    cta.appendChild(el("span", "offex-gate__cta-label", "Download the app"));
+    cta.appendChild(
+      el("span", "offex-gate__cta-meta", "Android \u00b7 version 8.0 \u00b7 15.9 MB")
+    );
+
+    var note = el(
+      "p",
+      "offex-gate__note",
+      "Tap the button to install. Your browser may ask you to allow installs from this site."
+    );
+
+    var contact = el("div", "offex-gate__contact");
+    contact.appendChild(el("span", "offex-gate__contact-text", "Need help? Message us on Instagram"));
+    var ig = el("a", "offex-gate__ig", IG_HANDLE);
+    ig.href = IG_URL;
+    ig.target = "_blank";
+    ig.rel = "noopener noreferrer";
+    contact.appendChild(ig);
+
+    card.appendChild(eyebrow);
+    card.appendChild(title);
+    card.appendChild(desc);
+    card.appendChild(cta);
+    card.appendChild(note);
+    card.appendChild(contact);
+    root.appendChild(card);
+
+    /* Backdrop clicks are swallowed: nothing behind the gate is reachable. */
+    root.addEventListener(
+      "click",
+      function (event) {
+        if (event.target === root) {
+          event.preventDefault();
+          event.stopPropagation();
+        }
+      },
+      true
+    );
+
+    /* Touch scrolling outside the card is swallowed too, so the page behind
+       cannot be scrolled with a finger on mobile. */
+    root.addEventListener(
+      "touchmove",
+      function (event) {
+        var inCard = card.contains(event.target);
+        var scrollable = card.scrollHeight > card.clientHeight + 1;
+        if (!inCard || !scrollable) {
+          event.preventDefault();
+        }
+      },
+      { passive: false }
+    );
+
+    return { root: root, card: card, cta: cta, ig: ig };
+  }
+
+  function trapFocus(event, parts) {
+    if (event.key !== "Tab") return;
+    var first = parts.cta;
+    var last = parts.ig;
+    var active = document.activeElement;
+    if (event.shiftKey) {
+      if (active === first || !parts.root.contains(active)) {
+        event.preventDefault();
+        last.focus();
+      }
+    } else if (active === last || !parts.root.contains(active)) {
+      event.preventDefault();
+      first.focus();
+    }
+  }
+
+  function lockScroll() {
+    document.documentElement.classList.add("offex-gate-lock");
+    if (document.body) document.body.classList.add("offex-gate-lock");
+    /* Inline fallback for pages whose stylesheet loads late. */
+    document.documentElement.style.overflow = "hidden";
+    if (document.body) document.body.style.overflow = "hidden";
+  }
+
+  var parts = null;
+  var observer = null;
+
+  function mount() {
+    parts = buildGate();
+    document.body.appendChild(parts.root);
+    lockScroll();
+
+    /* Escape never closes the gate; it is captured before the page sees it. */
+    document.addEventListener(
+      "keydown",
+      function (event) {
+        if (event.key === "Escape" || event.key === "Esc" || event.keyCode === 27) {
+          event.preventDefault();
+          event.stopPropagation();
+          return;
+        }
+        trapFocus(event, parts);
+      },
+      true
+    );
+
+    /* Keep keyboard focus inside the gate. */
+    document.addEventListener(
+      "focusin",
+      function (event) {
+        if (parts.root.contains(event.target)) return;
+        try {
+          parts.cta.focus({ preventScroll: true });
+        } catch (err) {
+          /* focus is a nicety, not a requirement */
+        }
+      },
+      true
+    );
+
+    try {
+      parts.cta.focus({ preventScroll: true });
+    } catch (err) {
+      /* ignore */
+    }
+
+    /* If another script strips the overlay out or unlocks the page, restore it. */
+    if (window.MutationObserver) {
+      observer = new MutationObserver(function () {
+        if (!document.getElementById("offex-gate")) {
+          document.body.appendChild(parts.root);
+        }
+        lockScroll();
+      });
+      observer.observe(document.body, { childList: true });
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", mount);
+  } else {
+    mount();
+  }
+})();
+
+</script>
+</head>
+<body class="oa-body">
+<header class="oa-header">
+  <div class="oa-header-in">
+    <a class="oa-brand" href="/"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="10" x2="3" y2="14"/><line x1="7.5" y1="6" x2="7.5" y2="18"/><line x1="12" y1="2" x2="12" y2="22"/><line x1="16.5" y1="7" x2="16.5" y2="17"/><line x1="21" y1="4" x2="21" y2="20"/></svg></span>Offex Audio</a>
+    <nav class="oa-nav" aria-label="Primary">
+      <a href="/#removeTool">Remove Silence</a>
+      <a href="/#enhanceTool">Enhancer</a>
+      <a href="/#isolateTool">Voice / BGM</a>
+      <a href="/blog">Guides</a>
+      <a href="/about">About</a>
+      <div class="lang-switcher">
+        <label for="langSelect">Language</label>
+        <select id="langSelect" class="lang-select" aria-label="Language">
+          <option value="/" data-lang="en">English</option>
+          <option value="/hi/" data-lang="hi">हिन्दी</option>
+          <option value="/es/" data-lang="es">Español</option>
+          <option value="/pt/" data-lang="pt">Português</option>
+          <option value="/ar/" data-lang="ar">العربية</option>
+          <option value="/ru/" data-lang="ru">Русский</option>
+          <option value="/id/" data-lang="id">Bahasa Indonesia</option>
+          <option value="/fr/" data-lang="fr">Français</option>
+          <option value="/de/" data-lang="de">Deutsch</option>
+        </select>
+      </div>
+            <a class="cta" href="/">Open tools</a>
+    </nav>
+  </div>
+</header>
+<main class="oa-shell">
+<div class="oa-hero">
+  <span class="oa-kicker">Audio guide</span>
+  <h1>5 Practical Ways to Clean Background Noise From Voice Recordings</h1>
+  <p class="lede">Offex Audio &middot; Practical audio-editing guide</p>
+</div>
+<article class="oa-card oa-prose">
+<p>Background noise is the most common reason a perfectly good recording sounds amateur. A ceiling fan, a laptop cooler, a fridge two rooms away, a neighbour's dog — none of it is loud, and all of it is there. The mistake beginners make is reaching for a single "denoise" button and dragging it to maximum, which trades the hiss for a watery, metallic voice that is somehow worse. Cleaning noise properly is a sequence of small, targeted moves, not one heroic setting. Here are five approaches, in the order an engineer would actually use them, with the numbers that make them work.</p>
+<h2>Before you touch a plugin, understand what you are fighting</h2>
+<p>Noise comes in two flavours, and they need different treatment. <strong>Broadband noise</strong> — hiss, fan whir, air conditioning — is spread evenly across the frequency spectrum. <strong>Tonal noise</strong> — a 50 Hz mains hum, a whining charger, a fluorescent buzz — sits at specific frequencies and stands out as a pitch.</p>
+<p>Your ears and a spectrogram can tell them apart instantly. Broadband noise looks like a grey haze across the whole display; tonal noise looks like bright horizontal lines. This matters because a high-pass filter kills hum but does almost nothing for hiss, while a spectral denoiser handles hiss but can leave a hum ringing. Match the tool to the noise.</p>
+<h2>1. Start with mic technique and gain staging, not software</h2>
+<p>The cheapest noise reduction is the noise you never record. Every dB of noise you avoid at the source is a dB you do not have to remove later, and every dB you remove in post costs you a little bit of voice.</p>
+<ul>
+<li><strong>Get closer.</strong> Halving the distance between mouth and mic raises the voice by roughly 6 dB while the room noise stays the same. That is a 6 dB improvement in signal-to-noise for free.</li>
+<li><strong>Set gain so peaks hit around −12 to −6 dBFS.</strong> If you record too quietly and boost later, you amplify the noise floor along with the voice. Recording at a healthy level keeps the noise down relative to the signal.</li>
+<li><strong>Kill the obvious sources.</strong> Turn off the fan, the AC, the fridge's ice maker. Record a five-second "room tone" clip with nobody speaking — you will need it later.</li>
+</ul>
+<p>A room treated with a thick rug, curtains, and a bookshelf behind the mic will outperform a cheap plugin every time. Foam panels help with reflections; they do very little for a hum.</p>
+<h2>2. High-pass filter to remove rumble and hum</h2>
+<p>Almost every voice recording has energy below the range of the human voice that contributes nothing but mud. Male voices rarely go below 80 Hz; female voices rarely below 150 Hz. Everything beneath that — desk thumps, traffic, mains hum at 50 Hz — can go.</p>
+<p>Apply a high-pass filter set to <strong>80–100 Hz for male voices</strong> and <strong>100–120 Hz for female voices</strong>. Use a gentle 12 dB/octave slope rather than a steep brick wall, which can introduce its own ringing. You will hear the recording get tighter and cleaner with no change to intelligibility.</p>
+<p>If you have a persistent 50 Hz hum (India runs on 50 Hz mains; the US and parts of the Americas use 60 Hz), a high-pass alone may not be enough. Add a narrow notch filter at the hum frequency and, if it is still audible, at its harmonics — 100 Hz, 150 Hz, 200 Hz. Set the notch to a high Q (around 20–30) so you only remove the offending pitch and not the neighbouring voice content.</p>
+<h2>3. Use a noise gate to silence the gaps</h2>
+<p>A gate is a volume switch that mutes the signal when it drops below a level you set. It does not clean the noise <em>during</em> speech, but it makes the pauses perfectly quiet, which hugely improves the perceived quality of a recording.</p>
+<p>Set the <strong>threshold just above the noise floor but below the quietest speech</strong>. If your room tone sits at −55 dBFS and your softest syllables peak around −35 dBFS, a threshold near −45 dBFS works. Add a <strong>hold time of 100–200 ms</strong> so the gate does not chop the ends of words, a <strong>release of 200–400 ms</strong> so it closes smoothly, and a <strong>range</strong> of −40 dB or so rather than a hard mute, which sounds less abrupt.</p>
+<p>Be careful with gates on expressive speech. If a guest trails off softly, an aggressive gate will cut them off mid-sentence. It is often better to gate lightly and let a denoiser handle the rest.</p>
+<h2>4. Learn a noise profile with spectral reduction</h2>
+<p>Spectral noise reduction is the workhorse for broadband hiss. It works by analysing a sample of pure noise, building a fingerprint of it, and then subtracting that fingerprint from the whole recording.</p>
+<p>The workflow is the same in every tool:</p>
+<ol>
+<li><strong>Select a clean sample of noise</strong> — your five-second room-tone clip, with no speech.</li>
+<li><strong>Ask the tool to "learn" or "capture" the profile.</strong></li>
+<li><strong>Apply the reduction</strong> across the file, starting gently.</li>
+<li><strong>Reduce by 6–10 dB at first</strong>, not 20+. This is the single most important number. Most hiss becomes inaudible with 6–10 dB of reduction; pushing to 20 dB is what produces the underwater, robotic artefacts people complain about.</li>
+<li><strong>Increase in small steps and stop</strong> as soon as the hiss disappears. The moment you can hear the voice changing character, you have gone too far.</li>
+</ol>
+<p>Listen for "musical noise" — a chirping, warbling texture left behind when the algorithm over-subtracts. If you hear it, back the reduction off.</p>
+<h2>5. Let an AI denoiser handle the hard cases</h2>
+<p>Traditional spectral tools treat noise as a static fingerprint, which fails when the noise changes — a passing car, a variable fan, a room with a mix of hum and hiss. Modern AI denoisers are trained on thousands of hours of paired clean and noisy speech, so they learn what a human voice <em>should</em> sound like and reconstruct it while suppressing everything else.</p>
+<p>The practical advantage is that they need almost no setup. There is no profile to capture and no reduction amount to guess. The trade-off is that a very aggressive model can slightly dull consonants and remove the natural air of a voice, so choose a tool with a strength or "mix" control and start around 70–80 percent rather than 100. Compare the processed voice against the original on headphones before committing.</p>
+<p>This is where a web tool genuinely helps. Offex Audio's free online cleaner removes background noise from voice recordings without any install, so you can upload a file, run it, and judge the result on your own audio in seconds.</p>
+<h2>Putting it together in the right order</h2>
+<p>The sequence matters as much as the settings. Do it in this order and each step makes the next one easier:</p>
+<ol>
+<li>Clean up the source and re-record if the noise is severe.</li>
+<li>High-pass filter at 80–120 Hz.</li>
+<li>Notch any hum at 50 Hz and its harmonics.</li>
+<li>Apply 6–10 dB of spectral or AI noise reduction.</li>
+<li>Gate lightly to quiet the gaps.</li>
+<li>Compare against the original and undo anything you cannot clearly hear as an improvement.</li>
+</ol>
+<h2>Conclusion</h2>
+<p>Noise cleaning is subtractive work, and every subtraction has a cost. The engineers whose recordings sound pristine are not using secret plugins; they are doing five small things well and refusing to overdo any of them. Fix the source, filter the rumble, notch the hum, reduce the hiss by a modest amount, and gate the gaps. Resist the urge to push a single control to maximum. Done in that order, with the numbers above as a starting point, even a noisy phone recording can come out sounding like it was captured in a proper studio.</p>
+<h2>Frequently asked questions</h2>
+<div class="oa-faq"><details><summary>What is the fastest way to remove background noise from a voice recording?</summary><p>A one-pass cleanup with an adaptive noise gate and a gentle high-pass filter removes most fan, hum and hiss. The Enhance Audio tool on the Offex Audio home page does this on our secure server in Light, Balanced or Strong mode.</p></details><details><summary>Does noise removal make voices sound robotic?</summary><p>Aggressive settings can. Start with a light or balanced pass, compare against the original at the same loudness, and only go stronger if the noise is still distracting.</p></details><details><summary>Should I remove noise before or after removing silence?</summary><p>Clean the noise first, then trim silence. If you cut silence first, the gate has less context to work out where the noise floor sits, and the result can pump.</p></details></div>
+<p style="margin-top:26px"><a class="oa-btn primary" href="/">Try the free audio tools &rarr;</a></p>
+<h2>Related guides and tools</h2>
+<div class="oa-grid"><a class="oa-tile" href="/record-clean-voice"><h3>Record clean voice at home</h3><p>Stop noise at the source so you need less cleanup later.</p></a><a class="oa-tile" href="/remove-echo-reverb"><h3>Remove echo and reverb</h3><p>Tackle room reflections that noise removal alone cannot fix.</p></a><a class="oa-tile" href="/#enhanceTool"><h3>Enhance Audio tool</h3><p>Clean noisy speech free on our secure server.</p></a></div>
+</article>
+</main>
+<footer class="oa-footer">
+  <div class="cols">
+    <div>
+      <a class="oa-brand" href="/"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="10" x2="3" y2="14"/><line x1="7.5" y1="6" x2="7.5" y2="18"/><line x1="12" y1="2" x2="12" y2="22"/><line x1="16.5" y1="7" x2="16.5" y2="17"/><line x1="21" y1="4" x2="21" y2="20"/></svg></span>Offex Audio</a>
+      <p style="margin-top:12px;max-width:36ch">Free online audio tools: remove silence, clean noisy voice recordings and separate voice from music. No install, no signup.</p>
+    </div>
+    <div><h4>Tools</h4>
+      <a href="/#removeTool">Remove Silence</a>
+      <a href="/#enhanceTool">Audio Enhancer</a>
+      <a href="/#isolateTool">Voice / BGM Isolation</a>
+      <a href="/">Open the tools</a>
+    </div>
+    <div><h4>Guides</h4>
+      <a href="/remove-silence-from-audio-guide">Remove silence from audio</a>
+      <a href="/clean-background-noise-voice-recordings">Clean background noise</a>
+      <a href="/remove-echo-reverb">Remove echo &amp; reverb</a>
+      <a href="/record-clean-voice">Record clean voice</a>
+      <a href="/blog">All guides</a>
+    </div>
+    <div><h4>Site</h4>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms</a>
+      <a href="/app-ui">App version</a>
+      <a href="https://www.instagram.com/offexyt" target="_blank" rel="noopener noreferrer">@offexyt</a>
+    </div>
+  </div>
+  <div class="base"><span>&copy; 2026 Offex Audio &middot; Free online audio tools</span><span>Made by Deepu</span></div>
+</footer>
+<script>
+(function(){if(!("serviceWorker" in navigator))return;try{
+navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){try{r.unregister();}catch(e){}});}).catch(function(){});
+}catch(e){}})();
+</script>
+<script src="/lang-switch.js" defer></script>
+</body></html>

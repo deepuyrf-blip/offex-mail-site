@@ -1,0 +1,650 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9424904813990636" crossorigin="anonymous"></script>
+<meta name="google-adsense-account" content="ca-pub-9424904813990636">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Remove Background Music From a Video</title>
+<link rel="canonical" href="https://offex.cyou/remove-background-music-from-a-video">
+<meta name="description" content="Need a video's music gone but the voice kept? Learn how to separate a music bed from dialogue, keep sync, and avoid the mistakes that ruin a clip.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#05060d">
+<meta name="author" content="Deepu">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Remove Background Music From a Video">
+<meta property="og:description" content="Need a video's music gone but the voice kept? Learn how to separate a music bed from dialogue, keep sync, and avoid the mistakes that ruin a clip.">
+<meta property="og:url" content="https://offex.cyou/remove-background-music-from-a-video">
+<meta property="og:site_name" content="Offex Audio">
+<meta property="og:image" content="https://offex.cyou/images/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Offex Audio free online audio tools">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Remove Background Music From a Video">
+<meta name="twitter:description" content="Need a video's music gone but the voice kept? Learn how to separate a music bed from dialogue, keep sync, and avoid the mistakes that ruin a clip.">
+<meta name="twitter:image" content="https://offex.cyou/images/og-cover.png">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=5">
+<link rel="stylesheet" href="/premium.css?v=5">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to Remove Background Music From a Video","description":"Need a video's music gone but the voice kept? Learn how to separate a music bed from dialogue, keep sync, and avoid the mistakes that ruin a clip.","inLanguage":"en","datePublished":"2026-10-17","dateModified":"2026-10-17","author":{"@type":"Person","name":"Deepu"},"publisher":{"@type":"Organization","name":"Offex Audio","url":"https://offex.cyou/"},"image":"https://offex.cyou/images/og-cover.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://offex.cyou/remove-background-music-from-a-video"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can you remove background music from a video without the original files?","acceptedAnswer":{"@type":"Answer","text":"Yes, with AI stem separation, which estimates and splits the voice and music. The result is good but not perfect: expect a faint trace of music in the dialogue stem."}},{"@type":"Question","name":"How do I stop the audio going out of sync?","acceptedAnswer":{"@type":"Answer","text":"Extract the audio once, process that single file, and re-attach it to the video. Avoid trimming the audio unless you re-align it to the picture afterwards."}},{"@type":"Question","name":"Is there a way to remove music without separation tools?","acceptedAnswer":{"@type":"Answer","text":"If you have the music as a separate track you can mute or duck it, which is cleaner than separation. If the music is only in the finished mix, you cannot EQ it out cleanly."}},{"@type":"Question","name":"Will removing the music damage the dialogue?","acceptedAnswer":{"@type":"Answer","text":"Where the voice and music overlapped, the voice may sound slightly softened. A light cleanup afterwards usually restores clarity."}}]}</script>
+
+  
+  
+<style id="offex-gate-css">
+/* Offex site gate — shared styles for the "site temporarily down" notice.
+   Warm glass card over a dimmed, blurred backdrop. Mobile-first: built to
+   read cleanly from 360px up, and never wider than the viewport. */
+
+.offex-gate,
+.offex-gate *,
+.offex-gate *::before,
+.offex-gate *::after {
+  box-sizing: border-box;
+}
+
+.offex-gate {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 2147483000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  overflow: hidden;
+  background:
+    radial-gradient(120% 90% at 50% 0%, rgba(64, 38, 16, 0.9), rgba(20, 12, 6, 0.95) 72%),
+    rgba(18, 11, 6, 0.94);
+  -webkit-backdrop-filter: blur(12px) saturate(115%);
+  backdrop-filter: blur(12px) saturate(115%);
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  animation: offex-gate-fade 0.28s ease-out both;
+}
+
+.offex-gate-lock {
+  overflow: hidden;
+}
+
+.offex-gate__card {
+  position: relative;
+  width: 100%;
+  max-width: 430px;
+  max-height: calc(100vh - 32px);
+  max-height: calc(100dvh - 32px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  padding: 22px 18px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  border-radius: 22px;
+  background:
+    radial-gradient(140% 70% at 50% -10%, rgba(255, 214, 156, 0.75), rgba(255, 214, 156, 0) 62%),
+    linear-gradient(168deg, rgba(255, 253, 248, 0.97), rgba(255, 245, 232, 0.95) 55%, rgba(255, 238, 216, 0.96));
+  box-shadow:
+    0 24px 60px -18px rgba(46, 26, 10, 0.6),
+    0 1px 0 rgba(255, 255, 255, 0.8) inset,
+    0 0 0 1px rgba(205, 146, 82, 0.18) inset;
+  color: #33210f;
+  text-align: center;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  animation: offex-gate-rise 0.34s cubic-bezier(0.22, 0.9, 0.3, 1) both;
+}
+
+.offex-gate__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0 0 12px;
+  padding: 5px 11px;
+  border: 1px solid rgba(206, 142, 66, 0.35);
+  border-radius: 999px;
+  background: rgba(255, 236, 209, 0.75);
+  color: #9a5a12;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.offex-gate__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #d98218;
+  box-shadow: 0 0 0 0 rgba(217, 130, 24, 0.55);
+  animation: offex-gate-pulse 2.1s ease-out infinite;
+}
+
+.offex-gate__title {
+  margin: 0 0 10px;
+  color: #2c1a08;
+  font-size: 1.4rem;
+  font-weight: 800;
+  line-height: 1.18;
+  letter-spacing: -0.015em;
+}
+
+.offex-gate__text {
+  margin: 0 auto 18px;
+  max-width: 34ch;
+  color: #5b452c;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.offex-gate__cta {
+  display: block;
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 15px;
+  background: linear-gradient(180deg, #f2a44b 0%, #e08a22 48%, #c96f10 100%);
+  box-shadow:
+    0 10px 22px -10px rgba(150, 80, 8, 0.75),
+    0 1px 0 rgba(255, 255, 255, 0.55) inset,
+    0 -2px 0 rgba(120, 60, 4, 0.25) inset;
+  color: #ffffff;
+  text-decoration: none;
+  text-shadow: 0 1px 1px rgba(105, 52, 2, 0.35);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, filter 0.16s ease;
+}
+
+.offex-gate__cta-label {
+  display: block;
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+
+.offex-gate__cta-meta {
+  display: block;
+  margin-top: 3px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: rgba(255, 247, 236, 0.92);
+  text-shadow: none;
+}
+
+.offex-gate__cta:hover {
+  filter: brightness(1.03);
+}
+
+.offex-gate__cta:active {
+  transform: translateY(1px);
+  box-shadow:
+    0 6px 14px -10px rgba(150, 80, 8, 0.8),
+    0 1px 0 rgba(255, 255, 255, 0.4) inset;
+}
+
+.offex-gate__note {
+  margin: 10px 0 0;
+  color: #7d6549;
+  font-size: 0.76rem;
+  line-height: 1.45;
+}
+
+.offex-gate__contact {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(196, 146, 92, 0.28);
+  font-size: 0.83rem;
+  line-height: 1.5;
+  color: #6b5338;
+}
+
+.offex-gate__contact-text {
+  display: block;
+}
+
+.offex-gate__ig {
+  display: inline-block;
+  margin-top: 4px;
+  color: #b1600c;
+  font-weight: 800;
+  font-size: 0.95rem;
+  text-decoration: none;
+  border-bottom: 1.5px solid rgba(177, 96, 12, 0.35);
+}
+
+.offex-gate__ig:hover,
+.offex-gate__ig:focus {
+  color: #8f4a06;
+  border-bottom-color: rgba(143, 74, 6, 0.7);
+}
+
+.offex-gate__cta:focus-visible {
+  outline: none;
+  box-shadow:
+    0 0 0 3px rgba(143, 74, 6, 0.55),
+    0 10px 22px -10px rgba(150, 80, 8, 0.75),
+    0 1px 0 rgba(255, 255, 255, 0.55) inset;
+}
+
+.offex-gate__ig:focus-visible {
+  outline: 3px solid #8f4a06;
+  outline-offset: 2px;
+}
+
+@media (min-width: 520px) {
+  .offex-gate {
+    padding: 24px;
+  }
+
+  .offex-gate__card {
+    padding: 28px 26px 24px;
+    border-radius: 24px;
+  }
+
+  .offex-gate__title {
+    font-size: 1.62rem;
+  }
+
+  .offex-gate__text {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 359px) {
+  .offex-gate {
+    padding: 10px;
+  }
+
+  .offex-gate__card {
+    padding: 18px 14px 16px;
+  }
+
+  .offex-gate__title {
+    font-size: 1.24rem;
+  }
+}
+
+@keyframes offex-gate-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes offex-gate-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes offex-gate-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(217, 130, 24, 0.5);
+  }
+  70% {
+    box-shadow: 0 0 0 7px rgba(217, 130, 24, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(217, 130, 24, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .offex-gate,
+  .offex-gate__card,
+  .offex-gate__dot {
+    animation: none;
+  }
+
+  .offex-gate__cta {
+    transition: none;
+  }
+}
+
+</style>
+<script id="offex-gate-js">
+/* Offex site gate — "site temporarily down" notice with the app download.
+ *
+ * App-only mode: while the gate is on, the site cannot be used in a browser
+ * at all. The overlay covers the whole viewport, the page behind it cannot be
+ * clicked, scrolled or focused, and there is no way to close it from the UI
+ * (no close button, no backdrop click, no Escape). The only actions are
+ * "Download the app" and the Instagram contact link.
+ *
+ * ONE SWITCH: set OFFEX_GATE to false (and redeploy) to bring the normal
+ * site back on every page instantly. Nothing else needs to change.
+ *
+ * The gate is purely visual/pointer-based: it is appended to <body> as a
+ * sibling of the page, so all page HTML and text stay in the document and
+ * stay readable by crawlers. Nothing is removed, hidden with display:none,
+ * redirected or marked noindex.
+ */
+(function () {
+  "use strict";
+
+  /* ---- configuration -------------------------------------------------- */
+  var OFFEX_GATE = true;                        /* master switch        */
+  var APK_URL = "/OffexStudio.apk";
+  var APK_NAME = "OffexStudio.apk";
+  var IG_URL = "https://instagram.com/offexyt";
+  var IG_HANDLE = "@offexyt";
+
+  if (!OFFEX_GATE) return;
+  if (window.__offexGateMounted) return;
+  window.__offexGateMounted = true;
+
+  function el(tag, className, text) {
+    var node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text) node.textContent = text;
+    return node;
+  }
+
+  function buildGate() {
+    var root = el("div", "offex-gate");
+    root.id = "offex-gate";
+    root.setAttribute("role", "dialog");
+    root.setAttribute("aria-modal", "true");
+    root.setAttribute("aria-labelledby", "offex-gate-title");
+    root.setAttribute("aria-describedby", "offex-gate-desc");
+    /* Inline safety net: the gate stays full-screen and on top even if the
+       shared stylesheet fails to load. Everything else comes from gate.css. */
+    root.style.cssText =
+      "position:fixed;top:0;right:0;bottom:0;left:0;width:100%;height:100%;" +
+      "z-index:2147483000;display:flex;align-items:center;justify-content:center;padding:16px;";
+
+    var card = el("div", "offex-gate__card");
+
+    var eyebrow = el("p", "offex-gate__eyebrow");
+    eyebrow.appendChild(el("span", "offex-gate__dot"));
+    eyebrow.appendChild(document.createTextNode("Maintenance notice"));
+
+    var title = el("h2", "offex-gate__title", "Site temporarily down");
+    title.id = "offex-gate-title";
+
+    var desc = el(
+      "p",
+      "offex-gate__text",
+      "Please download the app and enjoy \u2014 the same tools, no browser needed. The website stays offline until further notice."
+    );
+    desc.id = "offex-gate-desc";
+
+    var cta = el("a", "offex-gate__cta");
+    cta.href = APK_URL;
+    cta.setAttribute("download", APK_NAME);
+    cta.setAttribute("rel", "noopener");
+    cta.appendChild(el("span", "offex-gate__cta-label", "Download the app"));
+    cta.appendChild(
+      el("span", "offex-gate__cta-meta", "Android \u00b7 version 8.0 \u00b7 15.9 MB")
+    );
+
+    var note = el(
+      "p",
+      "offex-gate__note",
+      "Tap the button to install. Your browser may ask you to allow installs from this site."
+    );
+
+    var contact = el("div", "offex-gate__contact");
+    contact.appendChild(el("span", "offex-gate__contact-text", "Need help? Message us on Instagram"));
+    var ig = el("a", "offex-gate__ig", IG_HANDLE);
+    ig.href = IG_URL;
+    ig.target = "_blank";
+    ig.rel = "noopener noreferrer";
+    contact.appendChild(ig);
+
+    card.appendChild(eyebrow);
+    card.appendChild(title);
+    card.appendChild(desc);
+    card.appendChild(cta);
+    card.appendChild(note);
+    card.appendChild(contact);
+    root.appendChild(card);
+
+    /* Backdrop clicks are swallowed: nothing behind the gate is reachable. */
+    root.addEventListener(
+      "click",
+      function (event) {
+        if (event.target === root) {
+          event.preventDefault();
+          event.stopPropagation();
+        }
+      },
+      true
+    );
+
+    /* Touch scrolling outside the card is swallowed too, so the page behind
+       cannot be scrolled with a finger on mobile. */
+    root.addEventListener(
+      "touchmove",
+      function (event) {
+        var inCard = card.contains(event.target);
+        var scrollable = card.scrollHeight > card.clientHeight + 1;
+        if (!inCard || !scrollable) {
+          event.preventDefault();
+        }
+      },
+      { passive: false }
+    );
+
+    return { root: root, card: card, cta: cta, ig: ig };
+  }
+
+  function trapFocus(event, parts) {
+    if (event.key !== "Tab") return;
+    var first = parts.cta;
+    var last = parts.ig;
+    var active = document.activeElement;
+    if (event.shiftKey) {
+      if (active === first || !parts.root.contains(active)) {
+        event.preventDefault();
+        last.focus();
+      }
+    } else if (active === last || !parts.root.contains(active)) {
+      event.preventDefault();
+      first.focus();
+    }
+  }
+
+  function lockScroll() {
+    document.documentElement.classList.add("offex-gate-lock");
+    if (document.body) document.body.classList.add("offex-gate-lock");
+    /* Inline fallback for pages whose stylesheet loads late. */
+    document.documentElement.style.overflow = "hidden";
+    if (document.body) document.body.style.overflow = "hidden";
+  }
+
+  var parts = null;
+  var observer = null;
+
+  function mount() {
+    parts = buildGate();
+    document.body.appendChild(parts.root);
+    lockScroll();
+
+    /* Escape never closes the gate; it is captured before the page sees it. */
+    document.addEventListener(
+      "keydown",
+      function (event) {
+        if (event.key === "Escape" || event.key === "Esc" || event.keyCode === 27) {
+          event.preventDefault();
+          event.stopPropagation();
+          return;
+        }
+        trapFocus(event, parts);
+      },
+      true
+    );
+
+    /* Keep keyboard focus inside the gate. */
+    document.addEventListener(
+      "focusin",
+      function (event) {
+        if (parts.root.contains(event.target)) return;
+        try {
+          parts.cta.focus({ preventScroll: true });
+        } catch (err) {
+          /* focus is a nicety, not a requirement */
+        }
+      },
+      true
+    );
+
+    try {
+      parts.cta.focus({ preventScroll: true });
+    } catch (err) {
+      /* ignore */
+    }
+
+    /* If another script strips the overlay out or unlocks the page, restore it. */
+    if (window.MutationObserver) {
+      observer = new MutationObserver(function () {
+        if (!document.getElementById("offex-gate")) {
+          document.body.appendChild(parts.root);
+        }
+        lockScroll();
+      });
+      observer.observe(document.body, { childList: true });
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", mount);
+  } else {
+    mount();
+  }
+})();
+
+</script>
+</head>
+<body class="oa-body">
+<header class="oa-header">
+  <div class="oa-header-in">
+    <a class="oa-brand" href="/"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="10" x2="3" y2="14"/><line x1="7.5" y1="6" x2="7.5" y2="18"/><line x1="12" y1="2" x2="12" y2="22"/><line x1="16.5" y1="7" x2="16.5" y2="17"/><line x1="21" y1="4" x2="21" y2="20"/></svg></span>Offex Audio</a>
+    <nav class="oa-nav" aria-label="Primary">
+      <a href="/#removeTool">Remove Silence</a>
+      <a href="/#enhanceTool">Enhancer</a>
+      <a href="/#isolateTool">Voice / BGM</a>
+      <a href="/blog">Guides</a>
+      <a href="/about">About</a>
+      <div class="lang-switcher">
+        <label for="langSelect">Language</label>
+        <select id="langSelect" class="lang-select" aria-label="Language">
+          <option value="/" data-lang="en">English</option>
+          <option value="/hi/" data-lang="hi">हिन्दी</option>
+          <option value="/es/" data-lang="es">Español</option>
+          <option value="/pt/" data-lang="pt">Português</option>
+          <option value="/ar/" data-lang="ar">العربية</option>
+          <option value="/ru/" data-lang="ru">Русский</option>
+          <option value="/id/" data-lang="id">Bahasa Indonesia</option>
+          <option value="/fr/" data-lang="fr">Français</option>
+          <option value="/de/" data-lang="de">Deutsch</option>
+        </select>
+      </div>
+            <a class="cta" href="/">Open tools</a>
+    </nav>
+  </div>
+</header>
+<main class="oa-shell">
+<div class="oa-hero">
+  <span class="oa-kicker">Audio guide</span>
+  <h1>How to Remove Background Music From a Video</h1>
+  <p class="lede">Removing a music bed while keeping the dialogue is one of the hardest everyday audio jobs. This guide explains the practical ways to do it, how to keep the audio in sync with the picture, and what to do when the music and voice overlap.</p>
+</div>
+<article class="oa-card oa-prose">
+<figure class="oa-figure"><img class="oa-figure-img" src="/images/background-music-removal.svg" alt="How to Remove Background Music From a Video — Offex Audio diagram" width="960" height="360" loading="lazy" decoding="async"><figcaption>Offex Audio &middot; How to Remove Background Music From a Video</figcaption></figure>
+<p>The problem is always the same: a video has a voice and a music bed playing at the same time, and you want one without the other. Because both were recorded together, they share the same frequencies at the same moments, and separating them is genuinely difficult. There is no single button that does it perfectly, but with the right approach you can get a result that is more than good enough for most videos.</p>
+<h2>First, decide which one you actually need</h2>
+<p>There are two opposite jobs, and they need different tools.</p>
+<ul>
+<li><strong>Keep the voice, drop the music.</strong> This is the common case: you want clean dialogue and no distracting song underneath.</li>
+<li><strong>Keep the music, drop the voice.</strong> This is the karaoke case, covered in the <a href="/separate-vocals-from-a-song">vocal separation guide</a>.</li>
+</ul>
+<p>Knowing which you want tells you which stem to keep, and it also tells you how much residue you can tolerate. A little music under dialogue is often acceptable; a little dialogue over a music bed usually is not.</p>
+<h2>Method 1 — Re-mix from the source (by far the best)</h2>
+<p>If you have access to the project or the original assets, the cleanest fix is not to separate anything at all. Mute the music track in the editor, or export the dialogue separately, and re-mix. This gives a perfect result because nothing was ever combined. It only works when you have the sources, so it is worth asking before you spend an hour on separation.</p>
+<h2>Method 2 — AI stem separation</h2>
+<p>When all you have is the finished video, source separation is the practical route. A model estimates the voice and the music and outputs them as separate tracks. You then keep the dialogue stem and discard the music stem. Tools such as Offex Audio's <a href="/#isolateTool">Voice / BGM Isolation</a> do exactly this on our server; it is shown as <em>Not connected</em> when the processor is offline.</p>
+<p>Expect some bleed: the dialogue stem will usually carry a faint ghost of the music, and where the two overlapped heavily the voice may sound slightly softened. For most social, instructional and interview videos this is perfectly usable, especially once the music is quiet in the mix anyway.</p>
+<h2>Method 3 — EQ and ducking (partial, but useful)</h2>
+<p>You cannot EQ a music bed out of a mix, but you can reduce how much it distracts. If the music sits mostly in a low or mid band, a careful cut in that band makes it less prominent. Even better, if you have the music as a separate track, you can <em>duck</em> it — automatically lowering it whenever the voice is present — so it never competes. This is not removal, but it is often what people actually wanted.</p>
+<h2>How to keep everything in sync</h2>
+<p>Audio and video drift apart easily when you process them separately, so handle sync deliberately.</p>
+<ul>
+<li><strong>Extract the audio once</strong> from the video, process that file, and re-attach the processed audio to the same video. Do not cut the audio into pieces unless you must.</li>
+<li><strong>Keep the original length.</strong> Some cleanup tools trim silence, which shortens the audio and throws it out of sync. If you trim, do it before you re-attach, and re-align to the picture.</li>
+<li><strong>Watch for latency.</strong> Some processing adds a tiny delay. Zoom in on a sharp sound — a clap or a door — and nudge the audio by a few frames if it is early or late.</li>
+<li><strong>Check the whole clip.</strong> Sync can look fine at the start and drift by the end, so watch a few points across the timeline.</li>
+</ul>
+<h2>Which tool should you use?</h2>
+<p>If you have the sources, re-mix — it is free and perfect. If you do not, use AI separation and accept a little residue. If you only need the music to stop competing, try ducking or a targeted EQ cut, which is far simpler than full separation. Offex Audio's separation tool is the middle path when you have only the finished file.</p>
+<h2>A word on rights</h2>
+<p>Removing or separating music does not change its copyright status. Only process videos you have the rights to work with, and be careful about using commercial music in published content.</p>
+<h2>Conclusion</h2>
+<p>Removing background music from a video is hard because the music and voice were recorded together. Prefer re-mixing from the sources when you can, use AI separation when you cannot, and fall back to ducking or EQ when you only need the music to step back. Handle sync deliberately, expect a little bleed, and you will get clean dialogue that sits properly under the picture.</p>
+<h2>Frequently asked questions</h2>
+<div class="oa-faq">
+<details><summary>Can you remove background music from a video without the original files?</summary><p>Yes, with AI stem separation, which estimates and splits the voice and music. The result is good but not perfect: expect a faint trace of music in the dialogue stem.</p></details>
+<details><summary>How do I stop the audio going out of sync?</summary><p>Extract the audio once, process that single file, and re-attach it to the video. Avoid trimming the audio unless you re-align it to the picture afterwards.</p></details>
+<details><summary>Is there a way to remove music without separation tools?</summary><p>If you have the music as a separate track you can mute or duck it, which is cleaner than separation. If the music is only in the finished mix, you cannot EQ it out cleanly.</p></details>
+<details><summary>Will removing the music damage the dialogue?</summary><p>Where the voice and music overlapped, the voice may sound slightly softened. A light cleanup afterwards usually restores clarity.</p></details>
+</div>
+<p style="margin-top:26px"><a class="oa-btn primary" href="/">Try the free audio tools &rarr;</a></p>
+<h2>Related guides and tools</h2>
+<div class="oa-grid">
+<a class="oa-tile" href="/separate-vocals-from-a-song"><h3>Separate vocals from a song</h3><p>The karaoke direction of the same technique.</p></a>
+<a class="oa-tile" href="/clean-up-audio-for-a-podcast"><h3>Clean up audio for a podcast</h3><p>Reuse the same cleanup steps on the dialogue stem.</p></a>
+<a class="oa-tile" href="/#isolateTool"><h3>Voice / BGM Isolation tool</h3><p>Split a video's audio into voice and music on our server.</p></a>
+</div>
+</article>
+</main>
+<footer class="oa-footer">
+  <div class="cols">
+    <div>
+      <a class="oa-brand" href="/"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="10" x2="3" y2="14"/><line x1="7.5" y1="6" x2="7.5" y2="18"/><line x1="12" y1="2" x2="12" y2="22"/><line x1="16.5" y1="7" x2="16.5" y2="17"/><line x1="21" y1="4" x2="21" y2="20"/></svg></span>Offex Audio</a>
+      <p style="margin-top:12px;max-width:36ch">Free online audio tools: remove silence, clean noisy voice recordings and separate voice from music. No install, no signup.</p>
+    </div>
+    <div><h4>Tools</h4>
+      <a href="/#removeTool">Remove Silence</a>
+      <a href="/#enhanceTool">Audio Enhancer</a>
+      <a href="/#isolateTool">Voice / BGM Isolation</a>
+      <a href="/">Open the tools</a>
+    </div>
+    <div><h4>Guides</h4>
+      <a href="/remove-silence-from-audio-guide">Remove silence from audio</a>
+      <a href="/clean-background-noise-voice-recordings">Clean background noise</a>
+      <a href="/remove-background-noise-from-a-recording">Remove background noise</a>
+      <a href="/remove-echo-reverb">Remove echo &amp; reverb</a>
+      <a href="/record-clean-voice">Record clean voice</a>
+      <a href="/blog">All guides</a>
+    </div>
+    <div><h4>Site</h4>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms</a>
+      <a href="/app-ui">App version</a>
+      <a href="https://www.instagram.com/offexyt" target="_blank" rel="noopener noreferrer">@offexyt</a>
+    </div>
+  </div>
+  <div class="base"><span>&copy; 2026 Offex Audio &middot; Free online audio tools</span><span>Made by Deepu</span></div>
+</footer>
+<script>
+(function(){if(!("serviceWorker" in navigator))return;try{
+navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){try{r.unregister();}catch(e){}});}).catch(function(){});
+}catch(e){}})();
+</script>
+<script src="/lang-switch.js" defer></script>
+</body>
+</html>
