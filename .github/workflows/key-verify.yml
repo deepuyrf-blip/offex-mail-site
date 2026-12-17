@@ -1,0 +1,33 @@
+name: key-verify
+
+on:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: check secrets
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          RESEND_KEY: ${{ secrets.RESEND_API_KEY }}
+        run: |
+          set -u
+          mask() { local v="$1"; if [ -z "$v" ]; then echo "VAZIO"; else echo "${v:0:6}… (${#v} chars)"; fi }
+          echo "CLOUDFLARE_API_TOKEN: $(mask "$CF_TOKEN")"
+          echo "HF_TOKEN:             $(mask "$HF_TOKEN")"
+          echo "RESEND_API_KEY:       $(mask "$RESEND_KEY")"
+          echo "--- testes reais ---"
+          if [ -n "$CF_TOKEN" ]; then
+            code=$(curl -s -o /tmp/c.json -w '%{http_code}' https://api.cloudflare.com/client/v4/user/tokens/verify -H "Authorization: Bearer $CF_TOKEN")
+            echo "cf tokens/verify -> $code $(head -c 200 /tmp/c.json)"
+          fi
+          if [ -n "$HF_TOKEN" ]; then
+            code=$(curl -s -o /tmp/h.json -w '%{http_code}' https://huggingface.co/api/whoami-v2 -H "Authorization: Bearer $HF_TOKEN")
+            echo "hf whoami -> $code $(head -c 160 /tmp/h.json)"
+          fi
+          if [ -n "$RESEND_KEY" ]; then
+            code=$(curl -s -o /tmp/r.json -w '%{http_code}' https://api.resend.com/domains -H "Authorization: Bearer $RESEND_KEY")
+            echo "resend domains -> $code $(head -c 200 /tmp/r.json)"
+          fi
